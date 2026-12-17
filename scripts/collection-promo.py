@@ -1,4 +1,4 @@
-"""Create a silent, still-only 4K reel with one second per palette.
+"""Create a silent, still-only 4K reel under 30 seconds.
 
 Run `uv run scripts/collection-promo.py` from the gallery directory.
 The script uses FFmpeg and the installed Manrope font package.
@@ -17,10 +17,13 @@ from fontTools.ttLib import TTFont
 from PIL import Image, ImageDraw, ImageFont
 
 ORDER = [
-    'Gruvbox', 'Amber Console', 'Ayu Dark', 'Solarized', 'Everforest', 'Zenburn',
+    'Gruvbox', 'Amber Console', 'Ayu Dark', 'Solarized', 'Evergreen Dark', 'Everforest', 'Zenburn',
     'Kanagawa Dragon', 'Nord', 'One Dark', 'GitHub Dark', 'Darcula', 'Vantablack',
     'Monokai', 'Tokyo Night', 'SynthWave ’84', 'Dracula', 'Palenight', 'Catppuccin',
-    'Lupine', 'GitHub Light', 'White', 'Kanagawa Lotus', 'Flexoki', 'Ayu Mirage',
+    'Lupine', 'Tokyo Night Day', 'Catppuccin Latte', 'Light Owl', 'One Light',
+    'GitHub Light', 'White', 'Material Lighter', 'Ayu Light', 'Solarized Light',
+    'Gruvbox Light', 'Everforest Light', 'Evergreen Light', 'Dayfox', 'PaperColor Light',
+    'Kanagawa Lotus', 'Flexoki', 'Rosé Pine Dawn', 'Ayu Mirage',
     'Horizon', 'Rosé Pine', 'Night Owl', 'Material Ocean', 'Poimandres',
 ]
 WIDTH, HEIGHT = 3840, 2160
@@ -60,8 +63,8 @@ def compose(group, number, fonts):
     swatches = swatches.resize((216, 55), Image.Resampling.LANCZOS)
     canvas.paste(swatches, (WIDTH - LEFT - 436, cy - 27), swatches)
     for i, scene in enumerate(group['works']):
-        with Image.open(f"public/wallpapers/{scene['id']}-6k.jpg") as art:
-            assert art.size == (6144, 3456)
+        with Image.open(f"public/previews/{scene['id']}.webp") as art:
+            assert art.width >= TILE_W and art.height >= TILE_H
             tile = art.resize((TILE_W, TILE_H), Image.Resampling.LANCZOS)
         x = LEFT + (i % 2) * (TILE_W + GAP)
         y = TOP + (i // 2) * (TILE_H + GAP)
@@ -75,7 +78,8 @@ def main():
     parser.add_argument('--proof', type=Path)
     args = parser.parse_args()
     groups = {g['name']:g for g in json.loads(Path('src/collection.json').read_text())}
-    assert set(ORDER) == groups.keys() and len(groups) == len(ORDER) <= 30
+    assert set(ORDER) == groups.keys() and len(groups) == len(ORDER)
+    frames = min(30, 900 // len(ORDER))
     assert all(len(g['works']) == 4 for g in groups.values())
     assert len({w['id'] for g in groups.values() for w in g['works']}) == 4 * len(ORDER)
     if args.out.exists():
@@ -92,10 +96,10 @@ def main():
             if args.proof:
                 frame.resize((960, 540), Image.Resampling.LANCZOS).save(args.proof / f'{i:02}.png')
         render = folder / 'reel.mp4'
-        run(['ffmpeg', '-loglevel', 'error', '-framerate', '1', '-start_number', '1',
+        run(['ffmpeg', '-loglevel', 'error', '-framerate', f'30/{frames}', '-start_number', '1',
              '-i', folder / '%02d.png', '-vf', 'scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,fps=30',
-             '-c:v', 'libx264', '-threads', '8', '-preset', 'fast', '-crf', '14', '-g', '30',
-             '-keyint_min', '30', '-sc_threshold', '0', '-colorspace', 'bt709', '-color_trc', 'bt709',
+             '-c:v', 'libx264', '-threads', '8', '-preset', 'fast', '-crf', '14', '-g', str(frames),
+             '-keyint_min', str(frames), '-sc_threshold', '0', '-colorspace', 'bt709', '-color_trc', 'bt709',
              '-color_primaries', 'bt709', '-movflags', '+faststart', '-an', '-metadata',
              f'title=Pristine | {4 * len(ORDER)} wallpapers in {len(ORDER)} color schemes', render], check=True)
         render.rename(args.out)

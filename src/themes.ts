@@ -1,3 +1,10 @@
+export function downloadUrl(scheme: { release?: string }, id: string, format: '6k' | 'mobile') {
+  const base = scheme.release
+    ? `https://github.com/bjarneo/pristine/releases/download/${scheme.release}`
+    : './wallpapers';
+  return `${base}/${id}-${format}.jpg`;
+}
+
 export function themeUrl(name: string) {
   const slug = name.toLowerCase().normalize('NFD').replace(/\p{M}/gu, '').replace(/[^a-z0-9]+/g, '-');
   const version = slug === 'tokyo-night' ? 'v3' : 'v2';

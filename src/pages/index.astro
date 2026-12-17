@@ -2,8 +2,9 @@
 import '@fontsource-variable/manrope';
 import '../styles/gallery.css';
 import Icon from '../components/Icon.astro';
+import ModeFilter from '../components/ModeFilter.astro';
 import schemes from '../collection.json';
-import { themeUrl } from '../themes';
+import { downloadUrl, themeUrl } from '../themes';
 
 const [first] = schemes;
 const [cover] = first.works;
@@ -35,8 +36,9 @@ const count = schemes.reduce((sum, scheme) => sum + scheme.works.length, 0);
             <Icon name="down" size={16} />
           </button>
           <div id="schemes" class="menu" hidden>
+            <ModeFilter />
             {schemes.map((scheme, index) => (
-              <button aria-pressed={index === 0}>
+              <button data-scheme aria-pressed={index === 0}>
                 <span class="palette" aria-hidden="true">{scheme.colors.map(color => <i style={`background:${color}`}></i>)}</span>
                 {scheme.name}
                 <Icon name="check" size={17} />
@@ -74,10 +76,10 @@ const count = schemes.reduce((sum, scheme) => sum + scheme.works.length, 0);
             <Icon name="download" size={19} />Download<Icon name="down" size={16} />
           </button>
           <div id="downloads" class="menu" hidden>
-            <a href={`./wallpapers/${cover.id}-6k.jpg`} download>
+            <a href={downloadUrl(first, cover.id, '6k')} download>
               <Icon name="monitor" size={22} /><span>Desktop <small>6144 × 3456 · JPG</small></span><Icon name="download" size={17} />
             </a>
-            <a href={`./wallpapers/${cover.id}-mobile.jpg`} download>
+            <a href={downloadUrl(first, cover.id, 'mobile')} download>
               <Icon name="phone" size={22} /><span>Mobile <small>1620 × 3456 · JPG</small></span><Icon name="download" size={17} />
             </a>
             <a id="theme-link" href={themeUrl(first.name)} target="_blank" rel="noopener noreferrer">
@@ -93,6 +95,7 @@ const count = schemes.reduce((sum, scheme) => sum + scheme.works.length, 0);
     <dialog id="library" aria-label="All wallpapers">
       <div class="library-bar">
         <h2>Wallpapers</h2>
+        <ModeFilter />
         <button class="control circle" aria-label="Close grid" autofocus><Icon name="close" size={22} /></button>
       </div>
       {schemes.map(scheme => (

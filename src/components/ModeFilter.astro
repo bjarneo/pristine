@@ -1,0 +1,5 @@
+<div class="mode-filter" role="group" aria-label="Filter color schemes">
+  {['All', 'Light', 'Dark'].map(mode => (
+    <button type="button" data-mode={mode.toLowerCase()} aria-pressed={mode === 'All'}>{mode}</button>
+  ))}
+</div>

@@ -46,10 +46,10 @@ def upscale(source):
     return Image.fromarray(cv2.cvtColor(output, cv2.COLOR_BGR2RGB))
 
 
-def export(work):
+def export(work, destination):
     name = work['id']
     if args.missing and all(Path(path).is_file() for path in (
-        f'public/wallpapers/{name}-6k.jpg', f'public/wallpapers/{name}-mobile.jpg',
+        destination / f'{name}-6k.jpg', destination / f'{name}-mobile.jpg',
         f'public/previews/{name}-mobile.webp', f'public/previews/{name}-small.webp',
     )):
         return
@@ -70,13 +70,15 @@ def export(work):
         left = round(desktop.width * work['focus'] / 100) - 810
         mobile = desktop.crop((left, 0, left + 1620, desktop.height))
     for size, image in [('6k', desktop), ('mobile', mobile)]:
-        image.save(f'public/wallpapers/{name}-{size}.jpg', quality=96, subsampling=0, optimize=True)
+        image.save(destination / f'{name}-{size}.jpg', quality=96, subsampling=0, optimize=True)
     mobile.resize((810, 1728), Image.Resampling.LANCZOS).save(f'public/previews/{name}-mobile.webp', quality=88)
     source.resize((544, 306), Image.Resampling.LANCZOS).save(f'public/previews/{name}-small.webp', quality=85)
     print(name, flush=True)
 
 
-Path('public/wallpapers').mkdir(exist_ok=True)
 for scheme in json.loads(Path('src/collection.json').read_text()):
+    # Release assets stay outside the Pages artifact to keep it under 1 GB.
+    folder = Path('.cache/releases') / scheme['release'] if scheme.get('release') else Path('public/wallpapers')
+    folder.mkdir(parents=True, exist_ok=True)
     for work in scheme['works']:
-        export(work)
+        export(work, folder)

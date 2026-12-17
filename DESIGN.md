@@ -268,7 +268,9 @@ On devices with hover, open controls retain the hover treatment. Controls and fr
 
 ### Scheme selector and menus
 
-The scheme control pairs the samples with a label and a chevron. At widths up to 379px, only the menu and grid show the samples.
+The scheme control pairs the samples with a label and a chevron. At widths up to 410px, only the menu and grid show the samples.
+
+The scheme menu and grid share one filter with All, Light and Dark options. The selected option uses white with dark text. The filter stays visible as the list scrolls. Changing the filter keeps the current wallpaper in view until the visitor selects another one.
 
 The scheme menu opens 12px below the selector. A check marks the current scheme. The download menu opens 12px above its button and aligns with the right edge. Both chevrons turn 180 degrees when their menus open. The up and down arrow keys cycle through the rows. Escape closes the menu and returns focus to its control.
 

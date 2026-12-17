@@ -1,8 +1,10 @@
 # Pristine
 
-Explore 116 wallpapers in 29 color schemes. Each scene has a 6144 × 3456 desktop image and a 1620 × 3456 phone image.
+Explore 172 wallpapers in 43 color schemes. Each scene has a 6144 × 3456 desktop image and a 1620 × 3456 phone image.
 
 Choose a scheme or open **Grid**. Use the arrow keys or swipe to change scenes. Press `F` for a clean preview. Open **Download** to save a wallpaper or visit its Omarchy theme on GitHub.
+
+Select **All**, **Light**, or **Dark** in the scheme menu or grid. Both views share the same filter.
 
 ## Local development
 
@@ -24,6 +26,10 @@ Astro builds the static site in `dist/`. The Pages workflow uses the repository 
 
 ## Collection
 
-`src/collection.json` defines each palette, scene, description and portrait focus. The gallery loads WebP previews from `public/previews/`. The full JPEG files are in `public/wallpapers/`.
+`src/collection.json` defines each palette, scene, description and portrait focus. The gallery loads WebP previews from `public/previews/`.
+
+The first 29 collections use JPEG files in `public/wallpapers/`. For a collection with a `release` tag, Pristine links directly to the corresponding GitHub release assets. This keeps the site within the GitHub Pages size limit.
+
+To generate missing exports, run `uv run scripts/export.py --missing`. The script writes tagged downloads to `.cache/releases/<tag>/`. Attach both JPEGs for each new wallpaper to the matching release before deployment.
 
 The desktop exports use 3× super-resolution. Dot Hands uses the original Omarchy Vantablack artwork with a separate portrait composition.

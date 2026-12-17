@@ -293,5 +293,144 @@
       {"id":"fluting", "name":"Fluting", "focus":44, "alt":"Soft daylight grazes a sweeping white wall of closely spaced curved porcelain fins"},
       {"id":"vellum", "name":"Vellum", "focus":57, "alt":"Overlapping translucent sheets of white vellum form a sinuous wave in soft studio light"}
     ]
+  },
+  {
+    "name": "Catppuccin Latte", "light": true, "release": "daylight",
+    "colors": ["#1e66f5", "#7287fd", "#8839ef", "#ea76cb", "#dc8a78"],
+    "works": [
+      {"id":"porcelain", "name":"Porcelain", "focus":50, "alt":"A red canoe floats on a turquoise lake below pale limestone peaks"},
+      {"id":"periwinkle", "name":"Periwinkle", "focus":49, "alt":"A blue delphinium rises above white daisies"},
+      {"id":"portico", "name":"Portico", "focus":50, "alt":"Lilac arches surround a courtyard pool in the morning sun"},
+      {"id":"parasol", "name":"Parasol", "focus":37, "alt":"An ivory parasol rests against a lavender wall above the coast"}
+    ]
+  },
+  {
+    "name": "Gruvbox Light", "light": true, "release": "daylight",
+    "colors": ["#9d0006", "#af3a03", "#b57614", "#79740e", "#076678"],
+    "works": [
+      {"id":"timberline", "name":"Timberline", "focus":46, "alt":"A yellow train waits at a rural Japanese station under autumn leaves"},
+      {"id":"shortwave", "name":"Shortwave", "focus":50, "alt":"Afternoon sun falls on an ivory radio and a wooden workbench"},
+      {"id":"harvest", "name":"Harvest", "focus":50, "alt":"A dirt road curves past a lone oak in golden wheat fields"},
+      {"id":"lanterns", "name":"Machiya", "focus":45, "alt":"A paper lantern hangs outside a timber storefront in Kyoto"}
+    ]
+  },
+  {
+    "name": "Solarized Light", "light": true, "release": "daylight",
+    "colors": ["#268bd2", "#2aa198", "#859900", "#b58900", "#cb4b16"],
+    "works": [
+      {"id":"astrolabe", "name":"Armillary", "focus":50, "alt":"A brass armillary sphere casts a precise shadow on limestone"},
+      {"id":"wadi", "name":"Wadi", "focus":50, "alt":"A waterfall descends between golden sandstone cliffs into a turquoise pool"},
+      {"id":"brine", "name":"Brine", "focus":49, "alt":"A boat follows a winding canal through coastal salt pans"},
+      {"id":"meridianlight", "name":"Zellige", "focus":49, "alt":"A star-shaped tile fountain beneath an orange tree in a Moorish courtyard"}
+    ]
+  },
+  {
+    "name": "Rosé Pine Dawn", "light": true, "release": "daylight",
+    "colors": ["#286983", "#56949f", "#907aa9", "#b4637a", "#d7827e"],
+    "works": [
+      {"id":"rosarium", "name":"Rosarium", "focus":50, "alt":"Climbing roses frame the doorway of an old glass orangery"},
+      {"id":"porphyry", "name":"Porphyry", "focus":52, "alt":"A windswept pine above pink granite on the Corsican coast"},
+      {"id":"ballet", "name":"Adagio", "focus":33, "alt":"Light filters through peach curtains onto an empty dance studio floor"},
+      {"id":"sorbet", "name":"Rosefjord", "focus":34, "alt":"A pink cottage and snow peaks reflected in a Norwegian fjord"}
+    ]
+  },
+  {
+    "name": "Ayu Light", "light": true, "release": "daylight",
+    "colors": ["#f29718", "#ff6a00", "#86b300", "#4cbf99", "#36a3d9"],
+    "works": [
+      {"id":"orangegrove", "name":"Citrus", "focus":45, "alt":"Ripe oranges hang among glossy leaves against white stucco"},
+      {"id":"catamaran", "name":"Catamaran", "focus":49, "alt":"A white catamaran above turquoise shallows and pale sandbars"},
+      {"id":"sandsea", "name":"Sand Sea", "focus":49, "alt":"A tiny expedition vehicle on a golden dune beneath a bright sky"},
+      {"id":"reflector", "name":"Hangar", "focus":49, "alt":"A polished propeller plane stands in a sunlit hangar"}
+    ]
+  },
+  {
+    "name": "One Light", "light": true, "release": "daylight",
+    "colors": ["#4078f2", "#0184bc", "#50a14f", "#c18401", "#e45649"],
+    "works": [
+      {"id":"switchback", "name":"Switchback", "focus":44, "alt":"A red mountain train on a steep snowy slope"},
+      {"id":"cantilever", "name":"Cantilever", "focus":52, "alt":"White concrete and a red door reflect in a mountain pool"},
+      {"id":"velodrome", "name":"Velodrome", "focus":68, "alt":"Scarlet and blue lines curve around an empty wooden cycle track"},
+      {"id":"arctictern", "name":"Arctic Tern", "focus":48, "alt":"A white tern with a scarlet beak glides over icebergs"}
+    ]
+  },
+  {
+    "name": "Everforest Light", "light": true, "release": "daylight",
+    "colors": ["#3a94c5", "#35a77c", "#8da101", "#dfa000", "#f85552"],
+    "works": [
+      {"id":"fernlight", "name":"Fernlight", "focus":45, "alt":"Pale sunbeams light the fronds of tree ferns in a rainforest"},
+      {"id":"teaterraces", "name":"Tea Hills", "focus":46, "alt":"A farmhouse between rows of tea and misty mountain ridges"},
+      {"id":"birches", "name":"Birches", "focus":49, "alt":"A woodland path through silver birches and spring flowers"},
+      {"id":"meadowlark", "name":"Wild Oats", "focus":45, "alt":"A golden songbird perches on a wild oat stalk"}
+    ]
+  },
+  {
+    "name": "Tokyo Night Day", "light": true, "release": "daylight",
+    "colors": ["#2e7de9", "#007197", "#9854f1", "#b15c00", "#f52a65"],
+    "works": [
+      {"id":"shonan", "name":"Shonan", "focus":43, "alt":"A seaside railway crossing below summer clouds near Kamakura"},
+      {"id":"skytree", "name":"Skytree", "focus":50, "alt":"A broadcast tower rises over Tokyo and the Sumida River"},
+      {"id":"koinobori", "name":"Koinobori", "focus":54, "alt":"Three carp windsocks above the rooftops of a Japanese neighborhood"},
+      {"id":"engawa", "name":"Engawa", "focus":43, "alt":"A glass wind chime and morning glories frame a distant skyline"}
+    ]
+  },
+  {
+    "name": "Light Owl", "light": true, "release": "daylight",
+    "colors": ["#2aa298", "#4876d6", "#994cc3", "#bc5454", "#aa0982"],
+    "works": [
+      {"id":"snowyowl", "name":"Snowy Owl", "focus":47, "alt":"A snowy owl watches from a snow-covered stump"},
+      {"id":"islet", "name":"Islet", "focus":48, "alt":"A red boathouse on a granite island in white sea fog"},
+      {"id":"readingroom", "name":"The Library", "focus":48, "alt":"A teal reading chair among curved oak bookshelves"},
+      {"id":"glacierbay", "name":"Delta", "focus":46, "alt":"Braided glacial streams cut through pale volcanic sand"}
+    ]
+  },
+  {
+    "name": "Material Lighter", "light": true, "release": "daylight",
+    "colors": ["#6182b8", "#39adb5", "#91b859", "#f6a434", "#e53935"],
+    "works": [
+      {"id":"polymer", "name":"Polymer", "focus":47, "alt":"Translucent cyan and coral glass bends through white light"},
+      {"id":"lifeguard", "name":"South Beach", "focus":45, "alt":"A pink lifeguard tower on a white sand beach in Miami"},
+      {"id":"louvre", "name":"Oculus", "focus":51, "alt":"A circular opening in a white roof reveals turquoise sky"},
+      {"id":"laplane", "name":"Lane One", "focus":49, "alt":"A coral lane rope floats below a white diving board"}
+    ]
+  },
+  {
+    "name": "PaperColor Light", "light": true, "release": "daylight",
+    "colors": ["#444444", "#005f87", "#00875f", "#af8700", "#af0000"],
+    "works": [
+      {"id":"inkpeak", "name":"Sumi", "focus":52, "alt":"An ink mountain rises above misty pines beneath a vermilion sun"},
+      {"id":"koigarden", "name":"Koi", "focus":50, "alt":"Vermilion and blue-black carp circle among lily pads"},
+      {"id":"bambooleaf", "name":"Sparrow", "focus":45, "alt":"A russet sparrow among bamboo leaves on white rice paper"},
+      {"id":"snowpass", "name":"Snow Gate", "focus":50, "alt":"A vermilion gate marks a snowy road through a pine forest"}
+    ]
+  },
+  {
+    "name": "Dayfox", "light": true, "release": "daylight",
+    "colors": ["#2848a9", "#287980", "#396847", "#955c5b", "#b3434e"],
+    "works": [
+      {"id":"headland", "name":"Headland", "focus":50, "alt":"A white lighthouse overlooks chalk cliffs and pale blue water"},
+      {"id":"lakeshore", "name":"Lakeshore", "focus":48, "alt":"A cedar canoe rests beside a dock on a mountain lake"},
+      {"id":"vineyard", "name":"Vineyard", "focus":51, "alt":"Rows of grapevines lead to a hilltop village in Provence"},
+      {"id":"foxfire", "name":"Foxfire", "focus":46, "alt":"A red fox in tall grass above a valley at dawn"}
+    ]
+  },
+  {
+    "name": "Evergreen Dark", "colors": ["#4a9a68", "#52987a", "#6aae52", "#c4a64e", "#c87a5c"], "release": "daylight",
+    "works": [
+      {"id":"oldgrowth", "name":"Old Growth", "focus":50, "alt":"A giant cedar rises from moss-covered roots in deep green fog"},
+      {"id":"bivouac", "name":"Bivouac", "focus":48, "alt":"An orange tent glows in a wet spruce clearing at night"},
+      {"id":"blackwater", "name":"Blackwater", "focus":48, "alt":"Moonlight on a stream between mossy boulders in a dark forest"},
+      {"id":"hart", "name":"Hart", "focus":49, "alt":"The antlers of a red deer catch the light among dark spruces"}
+    ]
+  },
+  {
+    "name": "Evergreen Light", "light": true, "release": "daylight",
+    "colors": ["#276742", "#39735f", "#527942", "#926b22", "#a45438"],
+    "works": [
+      {"id":"silverfir", "name":"Silver Fir", "focus":49, "alt":"A silver fir stands above a valley full of morning fog"},
+      {"id":"newgrowth", "name":"Fiddlehead", "focus":50, "alt":"Dew glistens on the spiral of an emerald fern"},
+      {"id":"hermitage", "name":"Hermitage", "focus":59, "alt":"A white cabin with a green roof overlooks a misty forest river"},
+      {"id":"highpasture", "name":"High Pasture", "focus":53, "alt":"White wildflowers in an alpine meadow below limestone peaks"}
+    ]
   }
 ]

@@ -1,5 +1,5 @@
 import schemes from '../collection.json';
-import { themeUrl } from '../themes';
+import { downloadUrl, themeUrl } from '../themes';
 
 const viewer = document.querySelector('main')!;
 const heading = document.querySelector('h1')!;
@@ -9,7 +9,9 @@ const picker = document.querySelector<HTMLButtonElement>('#scheme')!;
 const save = document.querySelector<HTMLButtonElement>('#download')!;
 const expand = document.querySelector<HTMLButtonElement>('#expand')!;
 const restore = document.querySelector<HTMLButtonElement>('#restore')!;
-const options = [...document.querySelectorAll<HTMLButtonElement>('#schemes button')];
+const options = [...document.querySelectorAll<HTMLButtonElement>('#schemes [data-scheme]')];
+const sections = [...library.querySelectorAll('section')];
+const filters = [...document.querySelectorAll<HTMLButtonElement>('.mode-filter button')];
 const frames = [...document.querySelectorAll<HTMLButtonElement>('.frame')];
 const tiles = [...library.querySelectorAll<HTMLButtonElement>('[data-id]')];
 const downloads = [...document.querySelectorAll<HTMLAnchorElement>('#downloads a')];
@@ -18,6 +20,21 @@ let scene = document.querySelector('picture')!;
 let scheme = 0;
 let index = 0;
 let pending: { picture: HTMLPictureElement; group: number; position: number } | undefined;
+
+function filterSchemes(mode: string) {
+  for (const button of filters) button.setAttribute('aria-pressed', String(button.dataset.mode === mode));
+  schemes.forEach((group, i) => {
+    const hidden = mode !== 'all' && mode !== (group.light ? 'light' : 'dark');
+    options[i].hidden = hidden;
+    sections[i].hidden = hidden;
+  });
+  document.getElementById('schemes')!.scrollTop = 0;
+  library.scrollTop = 0;
+}
+
+for (const button of filters) {
+  button.onclick = () => filterSchemes(button.dataset.mode!);
+}
 
 function select(group: number, position: number) {
   const work = schemes[group].works[position];
@@ -77,8 +94,8 @@ function commitSelection(group: number, position: number) {
   index = position;
   heading.textContent = work.name;
   frames.forEach((button, i) => button.setAttribute('aria-current', String(i === index)));
-  desktop.href = `./wallpapers/${work.id}-6k.jpg`;
-  mobile.href = `./wallpapers/${work.id}-mobile.jpg`;
+  desktop.href = downloadUrl(schemes[group], work.id, '6k');
+  mobile.href = downloadUrl(schemes[group], work.id, 'mobile');
   history.replaceState(null, '', `#${work.id}`);
   document.title = `${work.name} · ${name} | Pristine`;
 }
@@ -101,7 +118,9 @@ function toggleMenu(trigger: HTMLButtonElement, open: boolean) {
   const menu = document.getElementById(trigger.getAttribute('aria-controls')!)!;
   menu.hidden = !open;
   trigger.setAttribute('aria-expanded', String(open));
-  if (open && trigger === picker) options[scheme].scrollIntoView({ block: 'nearest' });
+  if (open && trigger === picker && !options[scheme].hidden) {
+    options[scheme].scrollIntoView({ block: 'nearest' });
+  }
 }
 
 function closeMenus() {
@@ -138,7 +157,7 @@ document.getElementById('grid')!.onclick = () => {
   library.showModal();
   library.scrollTop = 0;
 };
-library.querySelector('button')!.onclick = () => library.close();
+library.querySelector<HTMLButtonElement>('.library-bar > button')!.onclick = () => library.close();
 tiles.forEach(tile => {
   tile.onclick = () => {
     selectById(tile.dataset.id!);
@@ -180,7 +199,7 @@ document.addEventListener('keydown', event => {
       open.focus();
     } else if (['ArrowDown', 'ArrowUp'].includes(event.key)) {
       event.preventDefault();
-      const items = open === picker ? options : downloads;
+      const items = open === picker ? options.filter(option => !option.hidden) : downloads;
       const current = items.findIndex(item => item === document.activeElement);
       const delta = event.key === 'ArrowDown' ? 1 : -1;
       items[current === -1 ? (delta === 1 ? 0 : items.length - 1) : (current + delta + items.length) % items.length].focus();

@@ -20,7 +20,7 @@ Show one wallpaper at a time. Offer a grid to compare the collection. Provide a 
 
 ## Capabilities and Constraints
 
-Offer four wallpapers per scheme. Include more than six popular schemes. Provide 6K desktop downloads.
+Offer four wallpapers per scheme. Show all schemes or filter by light or dark mode. Provide 6K desktop downloads.
 
 Link each color scheme to its Omarchy theme on GitHub. Each repository includes four desktop wallpapers, four matching intros and a workspace 6 preview.
 
