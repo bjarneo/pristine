@@ -46,6 +46,48 @@ def upscale(source):
     return Image.fromarray(cv2.cvtColor(output, cv2.COLOR_BGR2RGB))
 
 
+def portrait(desktop, work):
+    # Wide subjects need a taller canvas. Continue the sky and ground outside the image.
+    width = round(desktop.width * work.get('portraitWidth', 0) / 100) or 1620
+    left = round(desktop.width * work['focus'] / 100) - width // 2
+    crop = desktop.crop((left, 0, left + width, desktop.height))
+    if width == 1620:
+        return crop
+    height = round(desktop.height * 1620 / width)
+    art = np.array(crop.resize((1620, height), Image.Resampling.LANCZOS))
+    top = (3456 - height) // 2
+    bottom = 3456 - height - top
+    if work['id'] in ('dingwei', 'kilnfire'):
+        # Taper the black lacquer edges into the surrounding negative space.
+        canvas = np.zeros((3456, 1620, 3), dtype=np.uint8)
+        edge = min(130, height // 9)
+        fade = np.sin(np.linspace(0, np.pi / 2, edge))[:, None, None] ** 2
+        art[:edge] = art[:edge] * fade
+        art[-edge:] = art[-edge:] * fade[::-1]
+        canvas[top:top + height] = art
+    else:
+        # Sample texture from the xuan paper, with a soft transition at the edges.
+        canvas = np.empty((3456, 1620, 3), dtype=np.uint8)
+        paper = np.array(desktop.crop((1081, 12, 1255, 116)))
+        tile = np.concatenate((paper, paper[:, ::-1]), axis=1)
+        tile = np.concatenate((tile, tile[::-1]), axis=0)
+        canvas[:] = np.tile(tile, (17, 5, 1))[:3456, :1620]
+        if work['id'] == 'firstspring':
+            # The branch enters from the right just below the top margin.
+            top = 390
+            bottom = 3456 - height - top
+        edge = round(height * .12)
+        alpha = np.ones(height)
+        if top:
+            alpha[:edge] = np.sin(np.linspace(0, np.pi / 2, edge)) ** 2
+        if bottom:
+            alpha[-edge:] = np.sin(np.linspace(np.pi / 2, 0, edge)) ** 2
+        field = canvas[top:top + height]
+        alpha = alpha[:, None, None]
+        field[:] = field * (1 - alpha) + art * alpha
+    return Image.fromarray(canvas)
+
+
 def export(work, destination):
     name = work['id']
     if args.missing and all(Path(path).is_file() for path in (
@@ -67,8 +109,7 @@ def export(work, destination):
         if source.size != (2048, 1152):
             raise ValueError(f'Expected a 2048 × 1152 source for {name}.')
         desktop = upscale(source)
-        left = round(desktop.width * work['focus'] / 100) - 810
-        mobile = desktop.crop((left, 0, left + 1620, desktop.height))
+        mobile = portrait(desktop, work)
     for size, image in [('6k', desktop), ('mobile', mobile)]:
         image.save(destination / f'{name}-{size}.jpg', quality=96, subsampling=0, optimize=True)
     mobile.resize((810, 1728), Image.Resampling.LANCZOS).save(f'public/previews/{name}-mobile.webp', quality=88)

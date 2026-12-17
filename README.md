@@ -1,6 +1,8 @@
 # Pristine
 
-Explore 172 wallpapers in 43 color schemes. Each scene has a 6144 × 3456 desktop image and a 1620 × 3456 phone image.
+Explore 180 wallpapers in 45 color schemes. Each scene has a 6144 × 3456 desktop image and a 1620 × 3456 phone image.
+
+Fire Goat Dark and Fire Goat Light celebrate the 2027 Lunar New Year. Each collection includes four scenes inspired by Chinese art and craft.
 
 Choose a scheme or open **Grid**. Use the arrow keys or swipe to change scenes. Press `F` for a clean preview. Open **Download** to save a wallpaper or visit its Omarchy theme on GitHub.
 

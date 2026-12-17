@@ -432,5 +432,25 @@
       {"id":"hermitage", "name":"Hermitage", "focus":59, "alt":"A white cabin with a green roof overlooks a misty forest river"},
       {"id":"highpasture", "name":"High Pasture", "focus":53, "alt":"White wildflowers in an alpine meadow below limestone peaks"}
     ]
+  },
+  {
+    "name": "Fire Goat Dark", "release": "fire-goat",
+    "colors": ["#ee604f", "#ef9457", "#efc174", "#a2b598", "#87aaa9"],
+    "works": [
+      {"id":"dingwei", "name":"Ding Wei", "focus":51, "portraitWidth":61, "alt":"Gold outlines a black goat's horns before a vermilion sun"},
+      {"id":"cinderpass", "name":"Cinder Pass", "focus":52.7, "alt":"A path of fire climbs through mountain mist to a goat beneath a crescent moon"},
+      {"id":"lanternriver", "name":"Lantern River", "focus":47, "alt":"A silk goat lantern glows aboard a boat in a canal at night"},
+      {"id":"kilnfire", "name":"Incense", "focus":46, "portraitWidth":47, "alt":"Smoke curls from a gilt bronze goat incense burner in a temple"}
+    ]
+  },
+  {
+    "name": "Fire Goat Light", "light": true, "release": "fire-goat",
+    "colors": ["#ac3326", "#b44925", "#916016", "#526c56", "#386667"],
+    "works": [
+      {"id":"firstspring", "name":"First Spring", "focus":69, "portraitWidth":39, "alt":"A white goat stands beneath red plum blossoms on a mountain ridge"},
+      {"id":"papercut", "name":"Jianzhi", "focus":50, "portraitWidth":47, "alt":"A cinnabar paper goat with peony patterns stands among ivory paper mountains"},
+      {"id":"threejoys", "name":"Three Joys", "focus":46, "portraitWidth":42, "alt":"Three goats stand on a riverbank below mountains in a Chinese ink wash"},
+      {"id":"gildedbough", "name":"Golden Bough", "focus":50, "alt":"A porcelain goat with a red tassel hangs from a kumquat branch"}
+    ]
   }
 ]
