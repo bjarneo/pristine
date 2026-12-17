@@ -1,0 +1,297 @@
+[
+  {
+    "name": "Gruvbox",
+    "colors": ["#ea6962", "#e1875c", "#d8a657", "#a9b665", "#7daea3"],
+    "works": [
+      {"id":"firewatch", "name":"Firewatch", "focus":68, "alt":"A fire lookout above a pine valley at sunset"},
+      {"id":"uplink", "name":"Uplink", "focus":56, "alt":"A satellite dish above an industrial skyline at dusk"},
+      {"id":"afterhours", "name":"After Hours", "focus":44, "alt":"A vintage computer beside a rain-streaked window"},
+      {"id":"passage", "name":"Passage", "focus":54, "alt":"A train rounds a bend in an autumn forest"}
+    ]
+  },
+  {
+    "name": "Nord",
+    "colors": ["#4c566a", "#5e81ac", "#81a1c1", "#88c0d0", "#e5e9f0"],
+    "works": [
+      {"id":"solstice", "name":"Solstice", "focus":45, "alt":"Moonlight over a snowy peak and a still fjord"},
+      {"id":"haven", "name":"Haven", "focus":61, "alt":"A cabin in a snowbound valley"},
+      {"id":"borealis", "name":"Borealis", "focus":61, "alt":"Northern lights above a dark sea stack"},
+      {"id":"drift", "name":"Drift", "focus":49, "alt":"A ship under a glacier wall"}
+    ]
+  },
+  {
+    "name": "Tokyo Night",
+    "colors": ["#7aa2f7", "#7dcfff", "#bb9af7", "#f7768e", "#ff9e64"],
+    "works": [
+      {"id":"downpour", "name":"Downpour", "focus":50, "alt":"A lone umbrella in a neon alley"},
+      {"id":"terminus", "name":"Terminus", "focus":65, "alt":"A late train beside a wet platform"},
+      {"id":"relay", "name":"Relay", "focus":56, "alt":"A red broadcast tower against deep blue clouds"},
+      {"id":"velocity", "name":"Velocity", "focus":47, "alt":"Red tail lights beneath a city overpass"}
+    ]
+  },
+  {
+    "name": "Everforest",
+    "colors": ["#7fbbb3", "#83c092", "#a7c080", "#dbbc7f", "#e69875"],
+    "works": [
+      {"id":"canopy", "name":"Canopy", "focus":49, "alt":"Mossy stairs and a torii gate in a cedar forest"},
+      {"id":"cascade", "name":"Cascade", "focus":54, "alt":"A hiker at the foot of a waterfall"},
+      {"id":"stillwater", "name":"Stillwater", "focus":44, "alt":"A wooden boat in the reeds of a mountain lake"},
+      {"id":"overgrown", "name":"Overgrown", "focus":59, "alt":"Green vines in an abandoned conservatory"}
+    ]
+  },
+  {
+    "name": "Catppuccin",
+    "colors": ["#89b4fa", "#b4befe", "#cba6f7", "#f5c2e7", "#f5e0dc"],
+    "works": [
+      {"id":"alpenglow", "name":"Alpenglow", "focus":51, "alt":"Pink light on a peak above violet mist"},
+      {"id":"transit", "name":"Transit", "focus":59, "alt":"An observatory beneath a crescent moon"},
+      {"id":"tides", "name":"Tides", "focus":53, "alt":"A sailboat beneath a lavender storm cloud"},
+      {"id":"wisteria", "name":"Wisteria", "focus":52, "alt":"Mount Fuji through a curtain of wisteria"}
+    ]
+  },
+  {
+    "name": "Dracula",
+    "colors": ["#6272a4", "#bd93f9", "#ff79c6", "#ff5555", "#ffb86c"],
+    "works": [
+      {"id":"vespers", "name":"Vespers", "focus":50, "alt":"Ravens around a gothic spire at twilight"},
+      {"id":"eclipse", "name":"Eclipse", "focus":50, "alt":"A red eclipse above a volcanic plain"},
+      {"id":"archive", "name":"Archive", "focus":61, "alt":"Stained glass casts violet light into a dark library"},
+      {"id":"tempest", "name":"Tempest", "focus":54, "alt":"Lightning behind a lighthouse in a gale"}
+    ]
+  },
+  {
+    "name": "Rosé Pine",
+    "colors": ["#c4a7e7", "#eb6f92", "#ebbcba", "#f6c177", "#9ccfd8"],
+    "works": [
+      {"id":"dusk", "name":"Dusk", "focus":48, "alt":"A tram on a steep and rainy street in Lisbon"},
+      {"id":"sanctuary", "name":"Sanctuary", "focus":57, "alt":"A hillside pagoda among cherry blossoms"},
+      {"id":"lowtide", "name":"Low Tide", "focus":55, "alt":"A rose sun framed by a rock arch"},
+      {"id":"embassy", "name":"Embassy", "focus":53, "alt":"A domed hotel lobby under a pink skylight"}
+    ]
+  },
+  {
+    "name": "Solarized",
+    "colors": ["#268bd2", "#2aa198", "#859900", "#b58900", "#cb4b16"],
+    "works": [
+      {"id":"sirocco", "name":"Sirocco", "focus":45, "alt":"A lone figure on a windswept dune"},
+      {"id":"abyss", "name":"Abyss", "focus":48, "alt":"A whale above a diver in deep blue water"},
+      {"id":"drydock", "name":"Dry Dock", "focus":46, "alt":"A cargo ship beneath cranes in an industrial port"},
+      {"id":"orbital", "name":"Orbital", "focus":42, "alt":"A space station in the first light above a planet"}
+    ]
+  },
+  {
+    "name": "Kanagawa Dragon",
+    "colors": ["#658594", "#8ba4b0", "#8a9a7b", "#c4b28a", "#c4746e"],
+    "works": [
+      {"id":"citadel", "name":"Citadel", "focus":49, "alt":"A Japanese castle above a sea of clouds at dusk"},
+      {"id":"cormorant", "name":"Cormorant", "focus":48, "alt":"A fisher with a fire basket on a quiet mountain river"},
+      {"id":"ronin", "name":"Ronin", "focus":50, "alt":"A lone traveler crosses a stone bridge in the rain"},
+      {"id":"undertow", "name":"Undertow", "focus":40, "alt":"A storm wave curls above volcanic rocks"}
+    ]
+  },
+  {
+    "name": "Kanagawa Lotus",
+    "light": true,
+    "colors": ["#4d699b", "#597b75", "#6f894e", "#f1e9d2", "#c84053"],
+    "works": [
+      {"id":"cranes", "name":"Cranes", "focus":48, "alt":"Two red-crowned cranes among snowy reeds"},
+      {"id":"redbridge", "name":"Red Bridge", "focus":48, "alt":"An arched red footbridge reflected in a garden pond"},
+      {"id":"daybreak", "name":"Daybreak", "focus":55, "alt":"A sailboat among misty islands at sunrise"},
+      {"id":"lotus", "name":"Lotus", "focus":42, "alt":"An ivory lotus flower above blue-green leaves"}
+    ]
+  },
+  {
+    "name": "Monokai",
+    "colors": ["#f25e86", "#f2c063", "#b2d977", "#78dce8", "#aba0f2"],
+    "works": [
+      {"id":"patchbay", "name":"Patch Bay", "focus":45, "alt":"A cyan waveform among the cables of a modular synthesizer"},
+      {"id":"nightshift", "name":"Night Shift", "focus":53, "alt":"A neon gas station on an empty desert road"},
+      {"id":"jellyfish", "name":"Jellyfish", "focus":41, "alt":"A coral jellyfish with luminous turquoise tendrils"},
+      {"id":"mainframe", "name":"Mainframe", "focus":61, "alt":"Rows of vintage computers under a cyan service light"}
+    ]
+  },
+  {
+    "name": "Vantablack",
+    "colors": ["#000000", "#404040", "#8d8d8d", "#cecece", "#ffffff"],
+    "works": [
+      {"id":"mare", "name":"Mare", "focus":49, "alt":"A thin silver crescent moon in a black sky"},
+      {"id":"monolith", "name":"Monolith", "focus":49, "alt":"A narrow shaft of daylight on a concrete wall"},
+      {"id":"raven", "name":"Raven", "focus":43, "alt":"Silver light traces the feathers of a black raven"},
+      {"id":"dot-hands", "name":"Dot Hands", "focus":50, "alt":"Two hands formed from white dots reach toward each other against black"}
+    ]
+  },
+  {
+    "name": "One Dark",
+    "colors": ["#61afef", "#56b6c2", "#98c379", "#c678dd", "#e06c75"],
+    "works": [
+      {"id":"meridian", "name":"Meridian", "focus":47, "alt":"An astronaut floats above a planet with blue clouds"},
+      {"id":"viaduct", "name":"Viaduct", "focus":47, "alt":"A concrete viaduct disappears into the city fog"},
+      {"id":"headwind", "name":"Headwind", "focus":50, "alt":"Wind turbines on a dark moor under storm clouds"},
+      {"id":"freight", "name":"Freight", "focus":60, "alt":"A locomotive casts a beam through a misty rail yard"}
+    ]
+  },
+  {
+    "name": "Amber Console",
+    "colors": ["#1e0c00", "#ab4500", "#dd5800", "#ff6b08", "#ffa86d"],
+    "works": [
+      {"id":"telemetry", "name":"Telemetry", "focus":52, "alt":"An amber globe on a vintage mission control display"},
+      {"id":"filament", "name":"Filament", "focus":42, "alt":"A bright orange coil inside a glass vacuum tube"},
+      {"id":"foundry", "name":"Foundry", "focus":48, "alt":"Molten steel pours from a ladle amid sparks"},
+      {"id":"solitude", "name":"Solitude", "focus":46, "alt":"A relay outpost beneath a ringed planet in a dust storm"}
+    ]
+  },
+  {
+    "name": "Flexoki",
+    "light": true,
+    "colors": ["#af3029", "#bc5215", "#ad8301", "#66800b", "#24837b"],
+    "works": [
+      {"id":"mesa", "name":"Mesa", "focus":51, "alt":"A desert road winds toward a tower of red sandstone"},
+      {"id":"atlas", "name":"Atlas", "focus":48, "alt":"A farmhouse and cypress trees above golden fields"},
+      {"id":"estuary", "name":"Estuary", "focus":45, "alt":"A red boathouse on a rocky Atlantic shore"},
+      {"id":"pressroom", "name":"Pressroom", "focus":49, "alt":"A typewriter and clothbound books in the afternoon sun"}
+    ]
+  },
+  {
+    "name": "Lupine",
+    "light": true,
+    "colors": ["#fafafa", "#358fff", "#3264eb", "#4a2fd0", "#8a4ad7"],
+    "works": [
+      {"id":"ribbon", "name":"Ribbon", "focus":50, "alt":"Translucent blue glass ribbons form a wave against white"},
+      {"id":"spire", "name":"Spire", "focus":44, "alt":"A cobalt glass tower rises from a misty city at dawn"},
+      {"id":"lupines", "name":"Lupines", "focus":33.5, "alt":"Dew on blue and violet lupines in a sunlit alpine meadow"},
+      {"id":"cirrus", "name":"Cirrus", "focus":48, "alt":"A snowbound peak casts blue shadows above the clouds"}
+    ]
+  },
+  {
+    "name": "GitHub Dark",
+    "colors": ["#2b7489", "#6ca4f8", "#56d364", "#e3b341", "#f78166"],
+    "works": [
+      {"id":"backbone", "name":"Backbone", "focus":49, "alt":"Suspension bridge cables converge on a steel tower above a dark bay in city fog"},
+      {"id":"cluster", "name":"Cluster", "focus":44, "alt":"Green lights glow among rows of dark glass server towers in a vast underground data center"},
+      {"id":"gantry", "name":"Gantry", "focus":51, "alt":"A silver space rocket waits on a floodlit launch pad under night clouds"},
+      {"id":"rooftops", "name":"Rooftops", "focus":40, "alt":"A single illuminated rooftop greenhouse overlooks a dense rain-dark skyline"}
+    ]
+  },
+  {
+    "name": "GitHub Light",
+    "light": true,
+    "colors": ["#ffffff", "#7cc4df", "#003e8a", "#07962a", "#970b16"],
+    "works": [
+      {"id":"atrium", "name":"Atrium", "focus":49, "alt":"A white spiral staircase rises around a tree beneath a glass skylight"},
+      {"id":"crossing", "name":"Crossing", "focus":60, "alt":"A lone cyclist in a red coat crosses a modern white cable bridge in morning fog"},
+      {"id":"facade", "name":"Facade", "focus":39, "alt":"A blue glass tower with a rippling silver facade rises into soft white clouds"},
+      {"id":"terrace", "name":"Terrace", "focus":47, "alt":"A stepped white hillside town overlooks a brilliant blue harbor through olive branches"}
+    ]
+  },
+  {
+    "name": "Ayu Dark",
+    "colors": ["#36a3d9", "#95e6cb", "#b8cc52", "#ffb454", "#ff7733"],
+    "works": [
+      {"id":"emberfall", "name":"Emberfall", "focus":46, "alt":"A river of orange lava tumbles down black basalt cliffs into a midnight sea"},
+      {"id":"divebell", "name":"Dive Bell", "focus":45, "alt":"A small yellow research submersible shines its searchlight on a deep submarine canyon"},
+      {"id":"blacktop", "name":"Blacktop", "focus":44, "alt":"A lone motorcycle with a golden headlight approaches on a wet desert highway under the Milky Way"},
+      {"id":"kiln", "name":"Kiln", "focus":49, "alt":"An incandescent glass vessel hangs from a blowpipe inside a shadowy glassworks"}
+    ]
+  },
+  {
+    "name": "Ayu Mirage",
+    "colors": ["#5ccfe6", "#d4bfff", "#ffd57f", "#ffae57", "#f07178"],
+    "works": [
+      {"id":"aerostat", "name":"Aerostat", "focus":50, "alt":"A solitary ochre hot air balloon floats between eroded stone spires in a misty valley at dawn"},
+      {"id":"saltflat", "name":"Salt Flat", "focus":43, "alt":"A remote vintage expedition truck stands on a mirror-like salt flat beneath towering peach storm clouds"},
+      {"id":"caravan", "name":"Caravan", "focus":41, "alt":"A tiny camel caravan follows the shadow line of a monumental dune under a thin crescent moon"},
+      {"id":"oasis", "name":"Oasis", "focus":43, "alt":"Date palms surround a terraced sandstone village in a vast gorge lit by the last gold light"}
+    ]
+  },
+  {
+    "name": "Night Owl",
+    "colors": ["#011627", "#82aaff", "#c792ea", "#21c7a8", "#addb67"],
+    "works": [
+      {"id":"sentinel", "name":"Sentinel", "focus":42, "alt":"A great horned owl perches on a twisted moonlit branch among dark pine boughs"},
+      {"id":"fireflies", "name":"Fireflies", "focus":50, "alt":"Thousands of tiny green fireflies float above an old boardwalk through a dense forest at midnight"},
+      {"id":"sleeper", "name":"Sleeper", "focus":43, "alt":"A lamp lights an open book beside a train window with a moonlit mountain range beyond"},
+      {"id":"silversky", "name":"Silver Sky", "focus":44, "alt":"A lone stargazer under a dense silver Milky Way stands on a windswept ridge above a shadowy lake"}
+    ]
+  },
+  {
+    "name": "Material Ocean",
+    "colors": ["#546e7a", "#82aaff", "#89ddff", "#c3e88d", "#ff5370"],
+    "works": [
+      {"id":"kelpforest", "name":"Kelp Forest", "focus":50, "alt":"Sunbeams stream between towering strands of giant kelp as a sea turtle glides toward the surface"},
+      {"id":"bluetide", "name":"Blue Tide", "focus":48, "alt":"A ribbon of bioluminescent blue surf traces a dark volcanic beach below towering cliffs"},
+      {"id":"breakwater", "name":"Breakwater", "focus":49, "alt":"A small red trawler heads into a vast wall of storm clouds on a rough turquoise sea"},
+      {"id":"trench", "name":"Trench", "focus":47, "alt":"A manta ray spreads its wings above a dark ocean trench framed by red sea fans"}
+    ]
+  },
+  {
+    "name": "Palenight",
+    "colors": ["#676e95", "#82aaff", "#c792ea", "#ff869a", "#ffcb6b"],
+    "works": [
+      {"id":"bluehour", "name":"Blue Hour", "focus":45, "alt":"A gondola drifts through an empty Venetian canal as warm light spills from old palazzo windows"},
+      {"id":"lavender", "name":"Lavender", "focus":45, "alt":"Rows of lavender lead toward a stone abbey beneath a violet summer thunderhead"},
+      {"id":"lunette", "name":"Lunette", "focus":53, "alt":"A sliver of moon hangs above a distant planet seen through a vast circular orbital window"},
+      {"id":"nightbloom", "name":"Night Bloom", "focus":41, "alt":"Pale moonflowers open among dark indigo leaves covered in dew against a soft night sky"}
+    ]
+  },
+  {
+    "name": "SynthWave ’84",
+    "colors": ["#614d85", "#ff7edb", "#fe4450", "#fede5d", "#36f9f6"],
+    "works": [
+      {"id":"causeway", "name":"Causeway", "focus":50, "alt":"A vintage red convertible drives toward a pink sunset on a palm-lined coastal highway"},
+      {"id":"vacancy", "name":"Vacancy", "focus":51, "alt":"Pink neon outlines a deserted midcentury motel beside a turquoise pool under tall palms at dusk"},
+      {"id":"cassette", "name":"Cassette", "focus":39, "alt":"A studio cassette deck with glowing analog meters sits beside a rainy window overlooking neon skyscrapers"},
+      {"id":"encore", "name":"Encore", "focus":47, "alt":"A lone chrome microphone stands on an empty nightclub stage under crossed magenta and cyan spotlights in haze"}
+    ]
+  },
+  {
+    "name": "Darcula",
+    "colors": ["#3c3f41", "#9aa7b0", "#4a83b8", "#f4af3d", "#bc6b43"],
+    "works": [
+      {"id":"machinehall", "name":"Turbine", "focus":44, "alt":"A colossal steam turbine stands beneath the sawtooth roof of an old power station in shafts of dusty light"},
+      {"id":"freightlift", "name":"Freight Lift", "focus":50, "alt":"A brass cage elevator glows at the center of a cavernous old concrete stairwell"},
+      {"id":"workbench", "name":"Workbench", "focus":47, "alt":"A vintage mechanical camera rests among precision tools under a single pool of light on a repair bench"},
+      {"id":"nightbus", "name":"Night Bus", "focus":47, "alt":"An old trolleybus with warm windows waits beneath a web of wires on a rainy concrete boulevard"}
+    ]
+  },
+  {
+    "name": "Zenburn",
+    "colors": ["#7f9f7f", "#8faf9f", "#f0dfaf", "#ffcfaf", "#dca3a3"],
+    "works": [
+      {"id":"woodsmoke", "name":"Woodsmoke", "focus":52, "alt":"A thin chimney plume rises from a weathered timber cottage among mossy trees in autumn mist"},
+      {"id":"reedbed", "name":"Reedbed", "focus":40, "alt":"A solitary grey heron waits at the edge of a reed marsh in drifting dawn fog"},
+      {"id":"stonepath", "name":"Stone Path", "focus":51, "alt":"Ancient worn steps wind uphill through a tunnel of gnarled beech trees and ochre leaves"},
+      {"id":"bindery", "name":"Bindery", "focus":53, "alt":"A handbound journal and a ceramic cup sit by an old cottage window overlooking rain-soaked woodland"}
+    ]
+  },
+  {
+    "name": "Horizon",
+    "colors": ["#6c6f93", "#ee64ac", "#e95678", "#fab795", "#59e1e3"],
+    "works": [
+      {"id":"hightide", "name":"High Tide", "focus":56, "alt":"A tall coastal rock needle casts a long reflection across wet sand at a brilliant coral sunset"},
+      {"id":"cablecar", "name":"Cable Car", "focus":46, "alt":"A tiny red gondola hangs high above layers of violet mountains beneath a peach evening sky"},
+      {"id":"flamingos", "name":"Flamingos", "focus":50, "alt":"Three flamingos stand in a vast shallow lagoon beneath immense clouds at rose dusk"},
+      {"id":"badlands", "name":"Badlands", "focus":40, "alt":"A ribbon of turquoise river cuts through layers of crimson canyon walls in the last light of sunset"}
+    ]
+  },
+  {
+    "name": "Poimandres",
+    "colors": ["#717cb4", "#add7ff", "#89ddff", "#5de4c7", "#fcc5e9"],
+    "works": [
+      {"id":"glacial", "name":"Glacial", "focus":50, "alt":"A narrow shaft of pale turquoise light enters a cathedral of translucent blue glacial ice"},
+      {"id":"spectrum", "name":"Spectrum", "focus":50, "alt":"A suspended sculptural glass prism refracts thin shafts of mint and lilac light against deep navy"},
+      {"id":"exosphere", "name":"Exosphere", "focus":49, "alt":"A luminous blue gas giant with delicate diagonal rings rises behind rugged dark peaks on an icy moon"},
+      {"id":"plume", "name":"Plume", "focus":49, "alt":"A delicate curling plume of translucent mint and periwinkle ink unfurls underwater in a vast midnight blue void"}
+    ]
+  },
+  {
+    "name": "White",
+    "light": true,
+    "colors": ["#ffffff", "#c0c0c0", "#808080", "#4a4a4a", "#1a1a1a"],
+    "works": [
+      {"id":"aperture", "name":"Aperture", "focus":34, "alt":"Concentric curved layers of snow-white paper form a sculptural off-center aperture with delicate shadows"},
+      {"id":"folds", "name":"Folds", "focus":46, "alt":"A sculptural white folded paper landscape rises in sharply defined diagonal ridges"},
+      {"id":"fluting", "name":"Fluting", "focus":44, "alt":"Soft daylight grazes a sweeping white wall of closely spaced curved porcelain fins"},
+      {"id":"vellum", "name":"Vellum", "focus":57, "alt":"Overlapping translucent sheets of white vellum form a sinuous wave in soft studio light"}
+    ]
+  }
+]

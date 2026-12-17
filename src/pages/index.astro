@@ -1,0 +1,119 @@
+---
+import '@fontsource-variable/manrope';
+import '../styles/gallery.css';
+import Icon from '../components/Icon.astro';
+import schemes from '../collection.json';
+import { themeUrl } from '../themes';
+
+const [first] = schemes;
+const [cover] = first.works;
+const count = schemes.reduce((sum, scheme) => sum + scheme.works.length, 0);
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#111110" />
+    <meta name="description" content={`Explore ${count} wallpapers in ${schemes.length} color schemes, from Gruvbox to Nord. Download 6K desktop and portrait mobile versions.`} />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <title>Pristine | 6K wallpapers by color scheme</title>
+  </head>
+  <body>
+    <main id="viewer" class:list={{ 'light-art': first.light }} aria-label="Wallpaper viewer">
+      <picture class="scene" style={`--focus:${cover.focus}%`}>
+        <source media="(max-aspect-ratio: 3/5)" srcset={`./previews/${cover.id}-mobile.webp`} />
+        <img src={`./previews/${cover.id}.webp`} alt={cover.alt} fetchpriority="high" draggable="false" />
+      </picture>
+      <div class="shade"></div>
+      <header>
+        <a href="./" class="brand" aria-label="Pristine home">Pristine</a>
+        <div class="picker">
+          <button id="scheme" class="control" aria-expanded="false" aria-controls="schemes" aria-label={`Color scheme: ${first.name}`}>
+            <span class="palette" aria-hidden="true">{first.colors.map(color => <i style={`background:${color}`}></i>)}</span>
+            <span class="scheme-name">{first.name}</span>
+            <Icon name="down" size={16} />
+          </button>
+          <div id="schemes" class="menu" hidden>
+            {schemes.map((scheme, index) => (
+              <button aria-pressed={index === 0}>
+                <span class="palette" aria-hidden="true">{scheme.colors.map(color => <i style={`background:${color}`}></i>)}</span>
+                {scheme.name}
+                <Icon name="check" size={17} />
+              </button>
+            ))}
+          </div>
+        </div>
+        <nav aria-label="View options">
+          <button id="grid" class="control" aria-label="Grid view" aria-haspopup="dialog">
+            <Icon name="grid" size={17} /><span>Grid</span>
+          </button>
+          <button id="expand" class="control circle" aria-label="View full screen" title="View full screen (F)"><Icon name="expand" /></button>
+        </nav>
+      </header>
+
+      <footer>
+        <div class="caption" aria-live="polite" aria-atomic="true">
+          <h1>{cover.name}</h1>
+          <p class="landscape"><Icon name="monitor" size={17} />6144 × 3456<span class="resolution">6K</span></p>
+          <p class="portrait"><Icon name="phone" size={17} />1620 × 3456</p>
+        </div>
+        <div class="filmstrip" role="group" aria-label="Wallpapers in this color scheme">
+          <button class="control circle" id="previous" aria-label="Previous wallpaper"><Icon name="left" size={22} /></button>
+          <div class="frames">
+            {first.works.map((work, i) => (
+              <button class="frame" aria-label={work.name} aria-current={i === 0 ? 'true' : 'false'}>
+                <img src={`./previews/${work.id}-small.webp`} alt="" width="544" height="306" draggable="false" />
+              </button>
+            ))}
+          </div>
+          <button class="control circle" id="next" aria-label="Next wallpaper"><Icon name="right" size={22} /></button>
+        </div>
+        <div class="save">
+          <button id="download" class="control" aria-expanded="false" aria-controls="downloads">
+            <Icon name="download" size={19} />Download<Icon name="down" size={16} />
+          </button>
+          <div id="downloads" class="menu" hidden>
+            <a href={`./wallpapers/${cover.id}-6k.jpg`} download>
+              <Icon name="monitor" size={22} /><span>Desktop <small>6144 × 3456 · JPG</small></span><Icon name="download" size={17} />
+            </a>
+            <a href={`./wallpapers/${cover.id}-mobile.jpg`} download>
+              <Icon name="phone" size={22} /><span>Mobile <small>1620 × 3456 · JPG</small></span><Icon name="download" size={17} />
+            </a>
+            <a id="theme-link" href={themeUrl(first.name)} target="_blank" rel="noopener noreferrer">
+              <Icon name="repository" size={22} /><span>Omarchy theme<small>View on GitHub</small></span><Icon name="external" size={17} />
+            </a>
+          </div>
+        </div>
+      </footer>
+      <button id="restore" class="control" hidden>Exit preview <Icon name="close" size={18} /></button>
+      <p id="error" role="alert" hidden>Could not load the preview. <button>Retry</button></p>
+    </main>
+
+    <dialog id="library" aria-label="All wallpapers">
+      <div class="library-bar">
+        <h2>Wallpapers</h2>
+        <button class="control circle" aria-label="Close grid" autofocus><Icon name="close" size={22} /></button>
+      </div>
+      {schemes.map(scheme => (
+        <section>
+          <div class="scheme-row">
+            <h3>{scheme.name} <span class="palette" aria-hidden="true">{scheme.colors.map(color => <i style={`background:${color}`}></i>)}</span></h3>
+            <a href={themeUrl(scheme.name)} target="_blank" rel="noopener noreferrer" aria-label={`${scheme.name} Omarchy theme on GitHub`}>
+              Omarchy theme <Icon name="external" size={16} />
+            </a>
+          </div>
+          <div class="tiles">
+            {scheme.works.map(work => (
+              <button data-id={work.id}>
+                <img src={`./previews/${work.id}-small.webp`} loading="lazy" width="544" height="306" alt="" />
+                {work.name}
+              </button>
+            ))}
+          </div>
+        </section>
+      ))}
+    </dialog>
+    <script src="../scripts/gallery.ts"></script>
+  </body>
+</html>
