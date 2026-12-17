@@ -57,7 +57,29 @@ def portrait(desktop, work):
     art = np.array(crop.resize((1620, height), Image.Resampling.LANCZOS))
     top = (3456 - height) // 2
     bottom = 3456 - height - top
-    if work['id'] in ('dingwei', 'kilnfire'):
+    if work['id'] in ('mothlight', 'starlane', 'windglass'):
+        # Continue the sky or water from a clear area of the original photograph.
+        # Keep the wings, fins and car at the same scale on both axes.
+        if work['id'] == 'starlane':
+            top = 3456 - height
+            field = desktop.crop((left, 0, left + width, 720))
+        elif work['id'] == 'mothlight':
+            top = 920
+            field = desktop.crop((0, 0, 1640, 1840))
+        else:
+            field = desktop.crop((3840, 0, 6144, 3456))
+        bottom = 3456 - height - top
+        canvas = np.empty((3456, 1620, 3), dtype=np.uint8)
+        edge = min(244, top // 2)
+        border = np.array(field.resize((1620, top + bottom + 2 * edge), Image.Resampling.LANCZOS))
+        canvas[:top] = border[:top]
+        fade = np.sin(np.linspace(0, np.pi / 2, edge))[:, None, None] ** 2
+        art[:edge] = art[:edge] * fade + border[top:top + edge] * (1 - fade)
+        if bottom:
+            canvas[-bottom:] = border[-bottom:]
+            art[-edge:] = art[-edge:] * (1 - fade) + border[-bottom - edge:-bottom] * fade
+        canvas[top:top + height] = art
+    elif work['id'] in ('dingwei', 'kilnfire'):
         # Taper the black lacquer edges into the surrounding negative space.
         canvas = np.zeros((3456, 1620, 3), dtype=np.uint8)
         edge = min(130, height // 9)

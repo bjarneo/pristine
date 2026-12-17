@@ -25,7 +25,7 @@ ORDER = [
     'Gruvbox Light', 'Everforest Light', 'Evergreen Light', 'Dayfox', 'PaperColor Light',
     'Kanagawa Lotus', 'Flexoki', 'Rosé Pine Dawn', 'Ayu Mirage',
     'Horizon', 'Rosé Pine', 'Night Owl', 'Material Ocean', 'Poimandres',
-    'Fire Goat Dark', 'Fire Goat Light',
+    'Fire Goat Dark', 'Fire Goat Light', 'Ethereal Light', 'Ethereal Dark',
 ]
 WIDTH, HEIGHT = 3840, 2160
 TILE_W, TILE_H, GAP = 1728, 972, 16

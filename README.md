@@ -1,6 +1,8 @@
 # Pristine
 
-Explore 180 wallpapers in 45 color schemes. Each scene has a 6144 × 3456 desktop image and a 1620 × 3456 phone image.
+Explore 188 wallpapers in 47 color schemes. Each scene has a 6144 × 3456 desktop image and a 1620 × 3456 phone image.
+
+Ethereal Dark and Ethereal Light pair midnight blue and peach with eight scenes from starlight to sunrise.
 
 Fire Goat Dark and Fire Goat Light celebrate the 2027 Lunar New Year. Each collection includes four scenes inspired by Chinese art and craft.
 
