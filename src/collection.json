@@ -472,5 +472,15 @@
       {"id":"windglass", "name":"Windglass", "focus":40.5, "portraitWidth":42, "alt":"A pearly betta with long peach and periwinkle fins swims toward the light"},
       {"id":"zephyr", "name":"Zephyr", "focus":50, "alt":"An ivory sailboat rests between pale cliffs under a pink morning sky"}
     ]
+  },
+  {
+    "name": "Kittelsen", "release": "kittelsen",
+    "colors": ["#131918", "#a3b385", "#89a7be", "#d6b779", "#ddd6bf"],
+    "works": [
+      {"id":"skogtroll", "name":"Skogtroll", "focus":51.2, "alt":"A forest troll watches the single lit window of a cottage beneath the pines"},
+      {"id":"nokken", "name":"Nøkken", "focus":49, "alt":"Two amber eyes peer through wet roots at a copper leaf on a forest lake"},
+      {"id":"grubleren", "name":"Grubleren", "focus":44.5, "alt":"A raven perches on a mountain troll’s nose above a snowy valley"},
+      {"id":"soriamoria", "name":"Soria Moria", "focus":51.45, "alt":"A traveller at a rope bridge looks across the mist toward a golden castle"}
+    ]
   }
 ]

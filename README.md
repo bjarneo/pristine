@@ -1,6 +1,8 @@
 # Pristine
 
-Explore 188 wallpapers in 47 color schemes. Each scene has a 6144 × 3456 desktop image and a 1620 × 3456 phone image.
+Explore 192 wallpapers in 48 color schemes. Each scene has a 6144 × 3456 desktop image and a 1620 × 3456 phone image.
+
+Kittelsen revisits Norwegian folk tales in four original illustrations inspired by Theodor Kittelsen’s art.
 
 Ethereal Dark and Ethereal Light pair midnight blue and peach with eight scenes from starlight to sunrise.
 
