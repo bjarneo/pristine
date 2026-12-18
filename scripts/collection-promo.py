@@ -17,7 +17,7 @@ from fontTools.ttLib import TTFont
 from PIL import Image, ImageDraw, ImageFont
 
 ORDER = [
-    'Gruvbox', 'Amber Console', 'Ayu Dark', 'Solarized', 'Evergreen Dark', 'Everforest', 'Kittelsen', 'Zenburn',
+    'Gruvbox', 'Amber Console', 'Ayu Dark', 'Solarized', 'Evergreen Dark', 'Everforest', 'Trollsk', 'Zenburn',
     'Kanagawa Dragon', 'Nord', 'One Dark', 'GitHub Dark', 'Darcula', 'Vantablack',
     'Monokai', 'Tokyo Night', 'SynthWave ’84', 'Dracula', 'Palenight', 'Catppuccin',
     'Lupine', 'Tokyo Night Day', 'Catppuccin Latte', 'Light Owl', 'One Light',

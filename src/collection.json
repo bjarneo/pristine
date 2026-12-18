@@ -474,7 +474,7 @@
     ]
   },
   {
-    "name": "Kittelsen", "release": "kittelsen",
+    "name": "Trollsk", "release": "trollsk",
     "colors": ["#131918", "#a3b385", "#89a7be", "#d6b779", "#ddd6bf"],
     "works": [
       {"id":"skogtroll", "name":"Skogtroll", "focus":51.2, "alt":"A forest troll watches the single lit window of a cottage beneath the pines"},
