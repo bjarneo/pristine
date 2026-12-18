@@ -269,7 +269,7 @@ h3 { gap: 14px; font-size: 20px; letter-spacing: -.025em; }
   font-weight: 600;
 }
 .scheme-row a:hover { color: #fff; text-decoration: underline; text-underline-offset: 4px; }
-.tiles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.tiles { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 20px; }
 .tiles button { text-align: left; font-size: 14px; font-weight: 600; color: #e4e3e0; }
 .tiles img { aspect-ratio: 16/9; height: auto; border-radius: 10px; margin-bottom: 10px; background: #222220; }
 .tiles [aria-current=true] img { outline: 2px solid white; outline-offset: 3px; }
@@ -292,7 +292,8 @@ h3 { gap: 14px; font-size: 20px; letter-spacing: -.025em; }
   footer { grid-template-columns: 1fr auto; row-gap: 32px; }
   .filmstrip { grid-row: 2; grid-column: 1 / -1; justify-self: center; gap: 20px; }
   .frame { width: min(13vw, 98px); }
-  .tiles { grid-template-columns: repeat(2, 1fr); }
+  .tiles { grid-auto-flow: row; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .tiles > :last-child:nth-child(odd) { grid-column: 1 / -1; }
   .caption p { margin-top: 7px; }
   .shade { background: linear-gradient(#0008, transparent 22%, transparent 51%, #000c); }
   .light-art .shade { background: linear-gradient(#000b, transparent 22%, transparent 48%, #000e); }
@@ -308,9 +309,10 @@ h3 { gap: 14px; font-size: 20px; letter-spacing: -.025em; }
   #grid, .control.circle { width: 40px; padding: 0; }
   #scheme { padding-inline: 12px; font-size: 13px; gap: 8px; }
   .palette i { width: 13px; height: 13px; }
-  .filmstrip { gap: 14px; width: 100%; max-width: 510px; }
-  .frames { flex: 1; }
+  .filmstrip { gap: 14px; width: 100%; min-width: 0; max-width: 510px; }
+  .frames { flex: 1; min-width: 0; }
   .frame { flex: 1; width: auto; min-width: 0; aspect-ratio: 1.25; border-radius: 7px; }
+  .frames:has(> :nth-child(5)) .frame { min-height: 36px; }
   .frame img { position: absolute; inset: 0; }
   .frame[aria-current=true]::after { inset: -4px; border-radius: 10px; }
   #download { height: 44px; font-size: 13px; padding-inline: 14px; gap: 7px; }
@@ -344,6 +346,7 @@ h3 { gap: 14px; font-size: 20px; letter-spacing: -.025em; }
   .brand { font-size: 17px; }
   .filmstrip { gap: 10px; }
   .frames { gap: 9px; }
+  .frames:has(> :nth-child(5)) { gap: 7px; }
 }
 @media (max-aspect-ratio: 3/5) {
   .scene img { object-position: center; }
@@ -356,6 +359,9 @@ h3 { gap: 14px; font-size: 20px; letter-spacing: -.025em; }
   .frame { width: 7vw; flex: none; aspect-ratio: 1.4; }
   .filmstrip { gap: 12px; width: auto; }
   .frames { flex: none; }
+  .filmstrip:has(.frame:nth-child(5)) { flex: 1; min-width: 0; justify-content: center; }
+  .frames:has(> :nth-child(5)) { flex: 1; max-width: calc(35vw + 44px); min-width: 0; }
+  .frames:has(> :nth-child(5)) .frame { flex: 1; min-width: 0; }
   .caption { width: 25%; }
   h1 { font-size: 22px; }
   .caption p { font-size: 12px; }

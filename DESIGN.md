@@ -228,7 +228,7 @@ The viewer covers the viewport. The image fills its bounds with `object-fit: cov
 
 The header and footer use equal outer columns around a center column that fits its content. The outer columns align to the larger of the side gutter and the safe area inset. The top and bottom offsets also account for safe areas.
 
-The grid fills a separate scrollable dialog. Its title and close control stay at the top. Each scheme occupies four equal columns with one label below each image. The gap between schemes is twice the gap between tiles on wide screens.
+The grid fills a separate scrollable dialog. Its title and close control stay at the top. Each wallpaper occupies one equal column on wide screens. A label sits below each image. The gap between schemes is twice the gap between tiles on wide screens.
 
 | Condition | Layout changes |
 | --- | --- |
@@ -282,7 +282,7 @@ The last row links to the selected Omarchy theme on GitHub. An external arrow di
 
 ### Filmstrip and grid
 
-Four thumbnails sit between circular arrow buttons. Inactive thumbnails use 82% opacity. The current thumbnail has a 2px white border that extends 5px beyond the image, or 4px on narrow screens. The current grid image has a 2px white outline with a 3px offset.
+One thumbnail per wallpaper sits between circular arrow buttons. Inactive thumbnails use 82% opacity. The current thumbnail has a 2px white border that extends 5px beyond the image, or 4px on narrow screens. The current grid image has a 2px white outline with a 3px offset.
 
 Hover restores full opacity and increases image brightness by 20% in both views. Only filmstrip frames move up by 3px. The arrow keys and horizontal swipes cycle through the current scheme. A grid selection closes the dialog and opens the chosen image.
 

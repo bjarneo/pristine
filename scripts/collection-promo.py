@@ -78,7 +78,8 @@ def main():
     parser.add_argument('--out', type=Path, default=Path.home() / 'Videos/Pristine-Collection-4K.mp4')
     parser.add_argument('--proof', type=Path)
     args = parser.parse_args()
-    groups = {g['name']:g for g in json.loads(Path('src/collection.json').read_text())}
+    # The reel uses only the four main scenes from each scheme.
+    groups = {g['name']: {**g, 'works': g['works'][:4]} for g in json.loads(Path('src/collection.json').read_text())}
     assert set(ORDER) == groups.keys() and len(groups) == len(ORDER)
     frames = min(30, 900 // len(ORDER))
     assert all(len(g['works']) == 4 for g in groups.values())

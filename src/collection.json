@@ -480,7 +480,8 @@
       {"id":"skogtroll", "name":"Skogtroll", "focus":51.2, "alt":"A forest troll watches the single lit window of a cottage beneath the pines"},
       {"id":"nokken", "name":"Nøkken", "focus":49, "alt":"Two amber eyes peer through wet roots at a copper leaf on a forest lake"},
       {"id":"grubleren", "name":"Grubleren", "focus":44.5, "alt":"A raven perches on a mountain troll’s nose above a snowy valley"},
-      {"id":"soriamoria", "name":"Soria Moria", "focus":51.45, "alt":"A traveller at a rope bridge looks across the mist toward a golden castle"}
+      {"id":"soriamoria", "name":"Soria Moria", "focus":51.45, "alt":"A traveller at a rope bridge looks across the mist toward a golden castle"},
+      {"id":"omarchy", "name":"Omarchy", "focus":50, "alt":"A troll peers over the carved Omarchy wordmark as a traveller raises a lantern beside a forest stream"}
     ]
   }
 ]

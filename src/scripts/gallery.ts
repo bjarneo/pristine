@@ -12,7 +12,8 @@ const restore = document.querySelector<HTMLButtonElement>('#restore')!;
 const options = [...document.querySelectorAll<HTMLButtonElement>('#schemes [data-scheme]')];
 const sections = [...library.querySelectorAll('section')];
 const filters = [...document.querySelectorAll<HTMLButtonElement>('.mode-filter button')];
-const frames = [...document.querySelectorAll<HTMLButtonElement>('.frame')];
+const filmstrip = document.querySelector<HTMLElement>('.frames')!;
+const frameTemplate = filmstrip.querySelector<HTMLButtonElement>('.frame')!;
 const tiles = [...library.querySelectorAll<HTMLButtonElement>('[data-id]')];
 const downloads = [...document.querySelectorAll<HTMLAnchorElement>('#downloads a')];
 const [desktop, mobile, theme] = downloads;
@@ -85,15 +86,17 @@ function commitSelection(group: number, position: number) {
     theme.href = themeUrl(name);
     picker.querySelector('.palette')!.replaceWith(options[group].querySelector('.palette')!.cloneNode(true));
     options.forEach((button, i) => button.setAttribute('aria-pressed', String(i === group)));
-    frames.forEach((button, i) => {
-      button.setAttribute('aria-label', works[i].name);
-      button.querySelector('img')!.src = `./previews/${works[i].id}-small.webp`;
-    });
+    filmstrip.replaceChildren(...works.map(work => {
+      const button = frameTemplate.cloneNode(true) as HTMLButtonElement;
+      button.setAttribute('aria-label', work.name);
+      button.querySelector('img')!.src = `./previews/${work.id}-small.webp`;
+      return button;
+    }));
   }
   scheme = group;
   index = position;
   heading.textContent = work.name;
-  frames.forEach((button, i) => button.setAttribute('aria-current', String(i === index)));
+  Array.from(filmstrip.children).forEach((button, i) => button.setAttribute('aria-current', String(i === index)));
   desktop.href = downloadUrl(schemes[group], work.id, '6k');
   mobile.href = downloadUrl(schemes[group], work.id, 'mobile');
   history.replaceState(null, '', `#${work.id}`);
@@ -109,7 +112,9 @@ function selectById(id: string) {
 
 function step(delta: number) {
   const target = pending?.position ?? index;
-  select(pending?.group ?? scheme, (target + delta + frames.length) % frames.length);
+  const group = pending?.group ?? scheme;
+  const count = schemes[group].works.length;
+  select(group, (target + delta + count) % count);
 }
 
 // Each menu stays next to its trigger in the tab order.
@@ -146,7 +151,10 @@ options.forEach((button, i) => {
   };
 });
 for (const link of downloads) link.onclick = () => { closeMenus(); save.focus(); };
-frames.forEach((button, i) => button.onclick = () => select(scheme, i));
+filmstrip.onclick = event => {
+  const frame = (event.target as Element).closest('.frame');
+  if (frame) select(scheme, Array.from(filmstrip.children).indexOf(frame));
+};
 document.getElementById('previous')!.onclick = () => step(-1);
 document.getElementById('next')!.onclick = () => step(1);
 error.querySelector('button')!.onclick = () => select(scheme, index);

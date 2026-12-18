@@ -1,8 +1,8 @@
 # Pristine
 
-Explore 192 wallpapers in 48 color schemes. Each scene has a 6144 × 3456 desktop image and a 1620 × 3456 phone image.
+Explore 193 wallpapers in 48 color schemes. Each scene has a 6144 × 3456 desktop image and a 1620 × 3456 phone image.
 
-Trollsk revisits Norwegian folk tales in four original illustrations inspired by Theodor Kittelsen’s art.
+Trollsk revisits Norwegian folk tales in five original illustrations inspired by Theodor Kittelsen’s art. The fifth shows the Omarchy wordmark carved into a fallen pine.
 
 Ethereal Dark and Ethereal Light pair midnight blue and peach with eight scenes from starlight to sunrise.
 

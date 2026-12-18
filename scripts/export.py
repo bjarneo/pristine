@@ -117,7 +117,14 @@ def export(work, destination):
         f'public/previews/{name}-mobile.webp', f'public/previews/{name}-small.webp',
     )):
         return
-    if name == 'dot-hands':
+    if name == 'omarchy':
+        # Both crops share the central carving. The phone crop includes more sky and water.
+        with Image.open('artworks/omarchy.webp') as original:
+            source = ImageOps.fit(original, (2048, 1152), Image.Resampling.LANCZOS)
+            mobile = ImageOps.fit(original, (1620, 3456), Image.Resampling.LANCZOS)
+        source.save('public/previews/omarchy.webp', quality=96, method=5)
+        desktop = upscale(source)
+    elif name == 'dot-hands':
         # The original dot grid needs one resample. A center crop loses both hands.
         original = Image.open('artworks/0-dot-hands.jpg').convert('RGB')
         desktop = ImageOps.fit(original, (6144, 3456), Image.Resampling.LANCZOS)
