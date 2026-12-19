@@ -483,5 +483,15 @@
       {"id":"soriamoria", "name":"Soria Moria", "focus":51.45, "alt":"A traveller at a rope bridge looks across the mist toward a golden castle"},
       {"id":"omarchy", "name":"Omarchy", "focus":50, "alt":"A troll peers over the carved Omarchy wordmark as a traveller raises a lantern beside a forest stream"}
     ]
+  },
+  {
+    "name": "Romance", "release": "romance",
+    "colors": ["#1b111c", "#ff8baa", "#ff526c", "#ffda86", "#f6e3e6"],
+    "works": [
+      {"id":"heartfire", "name":"Heartfire", "focus":50, "alt":"A glossy pixel art heart burns in the dark and sends one warm wave out"},
+      {"id":"in-stereo", "name":"In Stereo", "focus":48.5, "alt":"Two people share a pair of earbuds on the last train through a city in the rain"},
+      {"id":"duet", "name":"Duet", "focus":47.2, "alt":"Two cats sit together on a roof below a peach full moon over a bay"},
+      {"id":"mixtape", "name":"Mixtape", "focus":48.3, "alt":"A ruby cassette and a red rose lie on a dark desk in a band of light"}
+    ]
   }
 ]

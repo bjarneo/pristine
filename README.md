@@ -1,6 +1,8 @@
 # Pristine
 
-Explore 193 wallpapers in 48 color schemes. Each scene has a 6144 × 3456 desktop image and a 1620 × 3456 phone image.
+Explore 197 wallpapers in 49 color schemes. Each scene has a 6144 × 3456 desktop image and a 1620 × 3456 phone image.
+
+Romance pairs plum, cherry red and warm gold with four pixel art scenes. Heartfire is a still frame of the Heartfire visualizer of Music.
 
 Trollsk revisits Norwegian folk tales in five original illustrations inspired by Theodor Kittelsen’s art. The fifth shows the Omarchy wordmark carved into a fallen pine.
 

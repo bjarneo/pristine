@@ -31,6 +31,7 @@ cv2.setNumThreads(8)
 network = cv2.dnn_superres.DnnSuperResImpl_create()
 network.readModel(str(model))
 network.setModel('fsrcnn', 3)
+plates = Path('artworks/romance')
 
 
 def upscale(source):
@@ -133,6 +134,14 @@ def export(work, destination):
         mobile = Image.new('RGB', (1620, 3456), 'black')
         hands = ImageOps.fit(original, (1620, 1300), Image.Resampling.LANCZOS)
         mobile.paste(hands, (0, (mobile.height - hands.height) // 2))
+    elif (plates / f'{name}.png').is_file():
+        # Romance is pixel art with a desktop plate and a phone plate. Scale each cell with no filter.
+        with Image.open(plates / f'{name}.png') as plate:
+            desktop = plate.convert('RGB').resize((6144, 3456), Image.Resampling.NEAREST)
+        with Image.open(plates / f'{name}-mobile.png') as plate:
+            mobile = plate.convert('RGB').resize((1620, 3456), Image.Resampling.NEAREST)
+        source = desktop.resize((2048, 1152), Image.Resampling.BOX)
+        source.save(f'public/previews/{name}.webp', quality=96, method=5)
     else:
         source = Image.open(f'public/previews/{name}.webp')
         if source.size != (2048, 1152):
