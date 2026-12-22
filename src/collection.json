@@ -3,10 +3,12 @@
     "name": "Gruvbox",
     "colors": ["#ea6962", "#e1875c", "#d8a657", "#a9b665", "#7daea3"],
     "works": [
-      {"id":"firewatch", "name":"Firewatch", "focus":68, "alt":"A fire lookout above a pine valley at sunset"},
-      {"id":"uplink", "name":"Uplink", "focus":56, "alt":"A satellite dish above an industrial skyline at dusk"},
-      {"id":"afterhours", "name":"After Hours", "focus":44, "alt":"A vintage computer beside a rain-streaked window"},
-      {"id":"passage", "name":"Passage", "focus":54, "alt":"A train rounds a bend in an autumn forest"}
+      {"id":"firewatch", "name":"Firewatch", "focus":72, "alt":"A fire lookout above layers of pine forest at sunset"},
+      {"id":"uplink", "name":"Uplink", "focus":36, "alt":"A rusted radio telescope in an orange dust storm below desert mountains"},
+      {"id":"afterhours", "name":"After Hours", "focus":50, "alt":"A vintage computer and a desk lamp beside a rain-streaked workshop window"},
+      {"id":"passage", "name":"Passage", "focus":42, "alt":"A weathered electric train comes out of a misty autumn forest"},
+      {"id":"dialtone", "name":"Dial Tone", "focus":69, "alt":"A lit telephone booth under tall pines beside a wet mountain road"},
+      {"id":"sideb", "name":"Side B", "focus":27, "alt":"A worn record player in a wooden cabin in the evening sun"}
     ]
   },
   {

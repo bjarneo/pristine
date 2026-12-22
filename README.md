@@ -1,6 +1,8 @@
 # Pristine
 
-Explore 199 wallpapers in 49 color schemes. Each scene has a 6144 × 3456 desktop image and a 1620 × 3456 phone image.
+Explore 201 wallpapers in 49 color schemes. Each scene has a 6144 × 3456 desktop image and a 1620 × 3456 phone image.
+
+Gruvbox has six new scenes with film grain, rust and fog. Firewatch looks across layers of pine forest at sunset.
 
 Tokyo Night has six new scenes in indigo, cyan, lavender, coral and orange. Arterial follows an expressway to Tokyo Tower.
 
@@ -42,4 +44,4 @@ The first 29 collections use JPEG files in `public/wallpapers/`. For a collectio
 
 To generate missing exports, run `uv run scripts/export.py --missing`. The script writes tagged downloads to `.cache/releases/<tag>/`. Attach both JPEGs for each new wallpaper to the matching release before deployment.
 
-The desktop exports use 3× super-resolution. Tokyo Night uses the 6K masters in `artworks/tokyo-night/`. Dot Hands uses the original Omarchy Vantablack artwork with a separate portrait composition.
+The desktop exports use 3× super-resolution. Tokyo Night and Gruvbox use the 6K masters in `artworks/tokyo-night/` and `artworks/gruvbox/`. Dot Hands uses the original Omarchy Vantablack artwork with a separate portrait composition.
