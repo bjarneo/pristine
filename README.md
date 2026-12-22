@@ -1,6 +1,8 @@
 # Pristine
 
-Explore 203 wallpapers in 49 color schemes. Each scene has a 6144 × 3456 desktop image and a 1620 × 3456 phone image.
+Explore 207 wallpapers in 49 color schemes. Each scene has a 6144 × 3456 desktop image and a 1620 × 3456 phone image.
+
+GitHub Dark has six night scenes in navy, clear blue, green, orange and violet. GitHub Light has six bright scenes in snow, ice, chalk and fog. Fork shows a track that divides under a green signal.
 
 Rosé Pine has six new scenes in violet, dusty rose, soft gold and pine teal. Boathouse shows one lit window on a misty lake.
 
@@ -46,4 +48,4 @@ The first 29 collections use JPEG files in `public/wallpapers/`. For a collectio
 
 To generate missing exports, run `uv run scripts/export.py --missing`. The script writes tagged downloads to `.cache/releases/<tag>/`. Attach both JPEGs for each new wallpaper to the matching release before deployment.
 
-The desktop exports use 3× super-resolution. Tokyo Night, Gruvbox and Rosé Pine use the 6K masters in `artworks/tokyo-night/`, `artworks/gruvbox/` and `artworks/rose-pine/`. Dot Hands uses the original Omarchy Vantablack artwork with a separate portrait composition.
+The desktop exports use 3× super-resolution. Tokyo Night, Gruvbox, Rosé Pine and both GitHub schemes use the 6K masters in `artworks/tokyo-night/`, `artworks/gruvbox/`, `artworks/rose-pine/`, `artworks/github-dark/` and `artworks/github-light/`. Dot Hands uses the original Omarchy Vantablack artwork with a separate portrait composition.

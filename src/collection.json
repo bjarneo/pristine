@@ -170,23 +170,27 @@
   },
   {
     "name": "GitHub Dark",
-    "colors": ["#2b7489", "#6ca4f8", "#56d364", "#e3b341", "#f78166"],
+    "colors": ["#58a6ff", "#56d364", "#f78166", "#d2a8ff", "#e3b341"],
     "works": [
-      {"id":"backbone", "name":"Backbone", "focus":49, "alt":"Suspension bridge cables converge on a steel tower above a dark bay in city fog"},
-      {"id":"cluster", "name":"Cluster", "focus":44, "alt":"Green lights glow among rows of dark glass server towers in a vast underground data center"},
-      {"id":"gantry", "name":"Gantry", "focus":51, "alt":"A silver space rocket waits on a floodlit launch pad under night clouds"},
-      {"id":"rooftops", "name":"Rooftops", "focus":40, "alt":"A single illuminated rooftop greenhouse overlooks a dense rain-dark skyline"}
+      {"id":"vault", "name":"Vault", "focus":50, "alt":"A concrete archive door in the snow under a green aurora"},
+      {"id":"fathom", "name":"Fathom", "focus":67, "alt":"A giant octopus in the blue lamp of an old yellow submersible"},
+      {"id":"fork", "name":"Fork", "focus":60, "alt":"A railway track divides under a green signal in night fog"},
+      {"id":"hotfix", "name":"Hotfix", "focus":60, "alt":"Orange welding sparks fall from the bow of a rusty ship in a dry dock"},
+      {"id":"nightly", "name":"Nightly", "focus":76, "alt":"A white observatory dome above a moonlit sea of clouds"},
+      {"id":"uptime", "name":"Uptime", "focus":29, "alt":"A lighthouse beam crosses a night storm with violet lightning"}
     ]
   },
   {
     "name": "GitHub Light",
     "light": true,
-    "colors": ["#ffffff", "#7cc4df", "#003e8a", "#07962a", "#970b16"],
+    "colors": ["#ffffff", "#b6d7fc", "#0969da", "#1a7f37", "#cf222e"],
     "works": [
-      {"id":"atrium", "name":"Atrium", "focus":49, "alt":"A white spiral staircase rises around a tree beneath a glass skylight"},
-      {"id":"crossing", "name":"Crossing", "focus":60, "alt":"A lone cyclist in a red coat crosses a modern white cable bridge in morning fog"},
-      {"id":"facade", "name":"Facade", "focus":39, "alt":"A blue glass tower with a rippling silver facade rises into soft white clouds"},
-      {"id":"terrace", "name":"Terrace", "focus":47, "alt":"A stepped white hillside town overlooks a brilliant blue harbor through olive branches"}
+      {"id":"branch", "name":"Branch", "focus":67, "alt":"A bare old oak throws blue shadows on fresh snow"},
+      {"id":"merge", "name":"Merge", "focus":62, "alt":"Blue glacier channels join on pale gravel between hazy mountains"},
+      {"id":"icebreaker", "name":"Icebreaker", "focus":65, "alt":"A worn red icebreaker moves through white pack ice"},
+      {"id":"chalk", "name":"Chalk", "focus":52, "alt":"White chalk cliffs and green grass above a small red and white lighthouse"},
+      {"id":"slipway", "name":"Slipway", "focus":65, "alt":"A small wooden boat in a whitewashed workshop that opens to a blue fjord"},
+      {"id":"cableway", "name":"Cableway", "focus":34, "alt":"An old green cable car above a sea of fog and snowy mountains"}
     ]
   },
   {
