@@ -197,20 +197,23 @@
     "name": "Ayu Dark",
     "colors": ["#36a3d9", "#95e6cb", "#b8cc52", "#ffb454", "#ff7733"],
     "works": [
-      {"id":"emberfall", "name":"Emberfall", "focus":46, "alt":"A river of orange lava tumbles down black basalt cliffs into a midnight sea"},
-      {"id":"divebell", "name":"Dive Bell", "focus":45, "alt":"A small yellow research submersible shines its searchlight on a deep submarine canyon"},
-      {"id":"blacktop", "name":"Blacktop", "focus":44, "alt":"A lone motorcycle with a golden headlight approaches on a wet desert highway under the Milky Way"},
-      {"id":"kiln", "name":"Kiln", "focus":49, "alt":"An incandescent glass vessel hangs from a blowpipe inside a shadowy glassworks"}
+      {"id":"caldera", "name":"Caldera", "focus":67, "alt":"A calm black volcano erupts only in its reflection on a night lake"},
+      {"id":"ignition", "name":"Ignition", "focus":61, "alt":"A rocket starts at night and its smoke is a thunderstorm lit from inside"},
+      {"id":"prowl", "name":"Prowl", "focus":70, "alt":"A tiger with stripes that glow like embers walks through a dark forest"},
+      {"id":"flarestack", "name":"Flare Stack", "focus":66, "alt":"An oil platform burns its gas flame above a sea of clouds at night"},
+      {"id":"matinee", "name":"Matinee", "focus":58, "alt":"The light of an old film projector falls as gold sand in an empty cinema"},
+      {"id":"lode", "name":"Lode", "focus":58, "alt":"Glowing veins of gold light a flooded mine and a rusted ore cart"}
     ]
   },
   {
     "name": "Ayu Mirage",
     "colors": ["#5ccfe6", "#d4bfff", "#ffd57f", "#ffae57", "#f07178"],
     "works": [
-      {"id":"aerostat", "name":"Aerostat", "focus":50, "alt":"A solitary ochre hot air balloon floats between eroded stone spires in a misty valley at dawn"},
-      {"id":"saltflat", "name":"Salt Flat", "focus":43, "alt":"A remote vintage expedition truck stands on a mirror-like salt flat beneath towering peach storm clouds"},
-      {"id":"caravan", "name":"Caravan", "focus":41, "alt":"A tiny camel caravan follows the shadow line of a monumental dune under a thin crescent moon"},
-      {"id":"oasis", "name":"Oasis", "focus":43, "alt":"Date palms surround a terraced sandstone village in a vast gorge lit by the last gold light"}
+      {"id":"landlocked", "name":"Landlocked", "focus":55, "alt":"A rusted ship lies in desert dunes below an enormous gold moon"},
+      {"id":"matriarch", "name":"Matriarch", "focus":58, "alt":"An elephant as tall as the hills walks through mist behind small acacia trees"},
+      {"id":"supercell", "name":"Supercell", "focus":53, "alt":"A storm above a prairie turns around a round hole that is full of stars"},
+      {"id":"meantime", "name":"Meantime", "focus":66, "alt":"The full moon fills the open face of an old clock tower"},
+      {"id":"offseason", "name":"Off Season", "focus":70, "alt":"A lit Ferris wheel stands in the calm sea at dusk"}
     ]
   },
   {
@@ -348,10 +351,12 @@
     "name": "Ayu Light", "light": true, "release": "daylight",
     "colors": ["#f29718", "#ff6a00", "#86b300", "#4cbf99", "#36a3d9"],
     "works": [
-      {"id":"orangegrove", "name":"Citrus", "focus":45, "alt":"Ripe oranges hang among glossy leaves against white stucco"},
-      {"id":"catamaran", "name":"Catamaran", "focus":49, "alt":"A white catamaran above turquoise shallows and pale sandbars"},
-      {"id":"sandsea", "name":"Sand Sea", "focus":49, "alt":"A tiny expedition vehicle on a golden dune beneath a bright sky"},
-      {"id":"reflector", "name":"Hangar", "focus":49, "alt":"A polished propeller plane stands in a sunlit hangar"}
+      {"id":"sweetfish", "name":"Sweetfish", "focus":77, "alt":"Fish as long as trains swim through white fog above a small house"},
+      {"id":"floatplane", "name":"Floatplane", "focus":63, "alt":"An orange floatplane rests in fog on a lake that reflects a clear blue sky"},
+      {"id":"carrara", "name":"Carrara", "focus":62, "alt":"An orange excavator stands on round marble steps above a green pool"},
+      {"id":"puffin", "name":"Puffin", "focus":66, "alt":"A puffin as large as a sea cliff stands beside a white farmhouse"},
+      {"id":"apiary", "name":"Apiary", "focus":66, "alt":"White petals rise from the grass around old beehives in an apple orchard"},
+      {"id":"firstdraft", "name":"First Draft", "focus":70, "alt":"A paper mountain on a studio table has its own small clouds"}
     ]
   },
   {
