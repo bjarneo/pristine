@@ -22,7 +22,7 @@ Show one wallpaper at a time. Offer a grid to compare the collection. Provide a 
 
 Offer four wallpapers per scheme. Trollsk adds a fifth wallpaper with the Omarchy wordmark. Tokyo Night has six wallpapers. Show all schemes or filter by light or dark mode. Provide 6K desktop downloads.
 
-Link each color scheme to its Omarchy theme on GitHub. Each repository includes a workspace 6 preview and a matching intro for each desktop wallpaper. The Tokyo Night repository has no intros for its six wallpapers yet.
+Link each color scheme to its Omarchy theme on GitHub. Each repository includes a workspace 6 preview and a matching intro for each desktop wallpaper.
 
 ## Brand Commitments
 
