@@ -228,12 +228,12 @@ The viewer covers the viewport. The image fills its bounds with `object-fit: cov
 
 The header and footer use equal outer columns around a center column that fits its content. The outer columns align to the larger of the side gutter and the safe area inset. The top and bottom offsets also account for safe areas.
 
-The grid fills a separate scrollable dialog. Its title and close control stay at the top. Each wallpaper occupies one equal column on wide screens. A label sits below each image. The gap between schemes is twice the gap between tiles on wide screens.
+The grid fills a separate scrollable dialog. Its title and close control stay at the top. Each wallpaper occupies one equal column on wide screens. A scheme with six wallpapers uses two rows of three. A label sits below each image. The gap between schemes is twice the gap between tiles on wide screens.
 
 | Condition | Layout changes |
 | --- | --- |
-| Width up to 1080px | The title drops to 32px. Frames use 6.8vw. Download drops to 46px in height. |
-| Width up to 920px | The filmstrip spans a second row with a 32px gap above it. Frames use `min(13vw, 98px)`. The grid uses two columns. |
+| Width up to 1080px | The title drops to 32px. Frames use 6.8vw, or 5.4vw for six wallpapers. Download drops to 46px in height. |
+| Width up to 920px | The filmstrip spans a second row with a 32px gap above it. Frames use `min(13vw, 98px)`, or `min(10.5vw, 98px)` for six wallpapers. The grid uses two columns. |
 | Width up to 680px | The wordmark uses 19px text. The Grid control shows only its icon. The filmstrip spans the width below the caption. |
 | Width up to 450px | The scheme control centers between the wordmark and the two icon buttons. The scheme samples shrink to 11px. |
 | Width up to 379px | The side gutter drops to 14px. The scheme selector hides the samples. Download loses its chevron. |

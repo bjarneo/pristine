@@ -32,6 +32,7 @@ network = cv2.dnn_superres.DnnSuperResImpl_create()
 network.readModel(str(model))
 network.setModel('fsrcnn', 3)
 plates = Path('artworks/romance')
+masters = Path('artworks/tokyo-night')
 
 
 def upscale(source):
@@ -142,6 +143,13 @@ def export(work, destination):
             mobile = plate.convert('RGB').resize((1620, 3456), Image.Resampling.NEAREST)
         source = desktop.resize((2048, 1152), Image.Resampling.BOX)
         source.save(f'public/previews/{name}.webp', quality=96, method=5)
+    elif (masters / f'{name}.webp').is_file():
+        # The Tokyo Night masters are already 6K. Use them without a second upscale.
+        with Image.open(masters / f'{name}.webp') as master:
+            desktop = master.convert('RGB')
+        source = desktop.resize((2048, 1152), Image.Resampling.LANCZOS)
+        source.save(f'public/previews/{name}.webp', quality=96, method=5)
+        mobile = portrait(desktop, work)
     else:
         source = Image.open(f'public/previews/{name}.webp')
         if source.size != (2048, 1152):

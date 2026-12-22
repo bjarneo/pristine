@@ -270,6 +270,9 @@ h3 { gap: 14px; font-size: 20px; letter-spacing: -.025em; }
 }
 .scheme-row a:hover { color: #fff; text-decoration: underline; text-underline-offset: 4px; }
 .tiles { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 20px; }
+@media (min-width: 921px) {
+  .tiles:has(> :nth-child(6)) { grid-auto-flow: row; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
 .tiles button { text-align: left; font-size: 14px; font-weight: 600; color: #e4e3e0; }
 .tiles img { aspect-ratio: 16/9; height: auto; border-radius: 10px; margin-bottom: 10px; background: #222220; }
 .tiles [aria-current=true] img { outline: 2px solid white; outline-offset: 3px; }
@@ -283,6 +286,7 @@ h3 { gap: 14px; font-size: 20px; letter-spacing: -.025em; }
 }
 @media (max-width: 1080px) {
   .frame { width: 6.8vw; }
+  .frames:has(> :nth-child(6)) .frame { width: 5.4vw; }
   .filmstrip { gap: 15px; }
   .frames { gap: 11px; }
   h1 { font-size: 32px; }
@@ -292,6 +296,7 @@ h3 { gap: 14px; font-size: 20px; letter-spacing: -.025em; }
   footer { grid-template-columns: 1fr auto; row-gap: 32px; }
   .filmstrip { grid-row: 2; grid-column: 1 / -1; justify-self: center; gap: 20px; }
   .frame { width: min(13vw, 98px); }
+  .frames:has(> :nth-child(6)) .frame { width: min(10.5vw, 98px); }
   .tiles { grid-auto-flow: row; grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .tiles > :last-child:nth-child(odd) { grid-column: 1 / -1; }
   .caption p { margin-top: 7px; }
@@ -312,6 +317,7 @@ h3 { gap: 14px; font-size: 20px; letter-spacing: -.025em; }
   .filmstrip { gap: 14px; width: 100%; min-width: 0; max-width: 510px; }
   .frames { flex: 1; min-width: 0; }
   .frame { flex: 1; width: auto; min-width: 0; aspect-ratio: 1.25; border-radius: 7px; }
+  .frames:has(> :nth-child(6)) .frame { width: auto; }
   .frames:has(> :nth-child(5)) .frame { min-height: 36px; }
   .frame img { position: absolute; inset: 0; }
   .frame[aria-current=true]::after { inset: -4px; border-radius: 10px; }

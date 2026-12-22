@@ -23,10 +23,12 @@
     "name": "Tokyo Night",
     "colors": ["#7aa2f7", "#7dcfff", "#bb9af7", "#f7768e", "#ff9e64"],
     "works": [
-      {"id":"downpour", "name":"Downpour", "focus":50, "alt":"A lone umbrella in a neon alley"},
-      {"id":"terminus", "name":"Terminus", "focus":65, "alt":"A late train beside a wet platform"},
-      {"id":"relay", "name":"Relay", "focus":56, "alt":"A red broadcast tower against deep blue clouds"},
-      {"id":"velocity", "name":"Velocity", "focus":47, "alt":"Red tail lights beneath a city overpass"}
+      {"id":"arterial", "name":"Arterial", "focus":50, "alt":"An expressway winds through the city to the red lights of Tokyo Tower"},
+      {"id":"lastorder", "name":"Last Order", "focus":52, "alt":"A lone customer at a ramen stall under a railway bridge"},
+      {"id":"scramble", "name":"Scramble", "focus":51, "alt":"A taxi and a lone umbrella on an empty scramble crossing"},
+      {"id":"firstsnow", "name":"First Snow", "focus":49, "alt":"A vending machine lights fresh snow on a hillside lane"},
+      {"id":"hanami", "name":"Hanami", "focus":50, "alt":"Paper lanterns glow under cherry trees along a dark canal"},
+      {"id":"fujimi", "name":"Fujimi", "focus":50.5, "alt":"Mount Fuji behind the Shinjuku skyline at dusk"}
     ]
   },
   {
