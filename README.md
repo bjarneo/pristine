@@ -1,8 +1,8 @@
 # Pristine
 
-Explore 212 wallpapers in 49 color schemes. Each scene has a 6144 × 3456 desktop image and a 1620 × 3456 phone image.
+Explore 213 wallpapers in 49 color schemes. Each scene has a 6144 × 3456 desktop image and a 1620 × 3456 phone image.
 
-Ayu Dark, Ayu Mirage and Ayu Light have 17 new scenes. Each one looks like a photo and shows one thing that cannot be true. Caldera shows a calm volcano that erupts only in its reflection.
+Ayu Dark, Ayu Mirage and Ayu Light have 18 new scenes. Each one looks like a photo and shows one thing that cannot be true. Caldera shows a calm volcano that erupts only in its reflection.
 
 GitHub Dark has six night scenes in navy, clear blue, green, orange and violet. GitHub Light has six bright scenes in snow, ice, chalk and fog. Fork shows a track that divides under a green signal.
 

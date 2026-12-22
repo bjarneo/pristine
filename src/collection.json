@@ -213,7 +213,8 @@
       {"id":"matriarch", "name":"Matriarch", "focus":58, "alt":"An elephant as tall as the hills walks through mist behind small acacia trees"},
       {"id":"supercell", "name":"Supercell", "focus":53, "alt":"A storm above a prairie turns around a round hole that is full of stars"},
       {"id":"meantime", "name":"Meantime", "focus":66, "alt":"The full moon fills the open face of an old clock tower"},
-      {"id":"offseason", "name":"Off Season", "focus":70, "alt":"A lit Ferris wheel stands in the calm sea at dusk"}
+      {"id":"offseason", "name":"Off Season", "focus":70, "alt":"A lit Ferris wheel stands in the calm sea at dusk"},
+      {"id":"span", "name":"Span", "focus":87, "alt":"An old bridge climbs from a sea of fog up into a cloud"}
     ]
   },
   {
