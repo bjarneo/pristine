@@ -67,10 +67,12 @@
     "name": "Rosé Pine",
     "colors": ["#c4a7e7", "#eb6f92", "#ebbcba", "#f6c177", "#9ccfd8"],
     "works": [
-      {"id":"dusk", "name":"Dusk", "focus":48, "alt":"A tram on a steep and rainy street in Lisbon"},
-      {"id":"sanctuary", "name":"Sanctuary", "focus":57, "alt":"A hillside pagoda among cherry blossoms"},
-      {"id":"lowtide", "name":"Low Tide", "focus":55, "alt":"A rose sun framed by a rock arch"},
-      {"id":"embassy", "name":"Embassy", "focus":53, "alt":"A domed hotel lobby under a pink skylight"}
+      {"id":"dusk", "name":"Dusk", "focus":57, "alt":"An old yellow tram climbs a steep Lisbon street above the river at dusk"},
+      {"id":"sanctuary", "name":"Sanctuary", "focus":73, "alt":"A wooden pagoda with one lantern above a sea of mist, with cherry blossom in front"},
+      {"id":"lowtide", "name":"Low Tide", "focus":34, "alt":"A rose sun shines through a rock arch onto wet sand"},
+      {"id":"embassy", "name":"Embassy", "focus":65, "alt":"A worn rose armchair beside a brass lamp in a dark hotel lobby"},
+      {"id":"boathouse", "name":"Boathouse", "focus":30, "alt":"A boathouse with a lit window on a misty lake below rose mountains"},
+      {"id":"nocturne", "name":"Nocturne", "focus":55, "alt":"A grand piano with a lit candle in front of a large window above a city"}
     ]
   },
   {

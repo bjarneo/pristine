@@ -32,7 +32,7 @@ network = cv2.dnn_superres.DnnSuperResImpl_create()
 network.readModel(str(model))
 network.setModel('fsrcnn', 3)
 plates = Path('artworks/romance')
-masters = [Path('artworks/tokyo-night'), Path('artworks/gruvbox')]
+masters = [Path('artworks/tokyo-night'), Path('artworks/gruvbox'), Path('artworks/rose-pine')]
 
 
 def upscale(source):
@@ -144,7 +144,7 @@ def export(work, destination):
         source = desktop.resize((2048, 1152), Image.Resampling.BOX)
         source.save(f'public/previews/{name}.webp', quality=96, method=5)
     elif master_path := next((folder / f'{name}.webp' for folder in masters if (folder / f'{name}.webp').is_file()), None):
-        # The Tokyo Night and Gruvbox masters are already 6K. Use them without a second upscale.
+        # These masters are already 6K. Use them without a second upscale.
         with Image.open(master_path) as master:
             desktop = master.convert('RGB')
         source = desktop.resize((2048, 1152), Image.Resampling.LANCZOS)
