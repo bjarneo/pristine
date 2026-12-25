@@ -509,5 +509,16 @@
       {"id":"duet", "name":"Duet", "focus":47.2, "alt":"Two cats sit together on a roof below a peach full moon over a bay"},
       {"id":"mixtape", "name":"Mixtape", "focus":48.3, "alt":"A ruby cassette and a red rose lie on a dark desk in a band of light"}
     ]
+  },
+  {
+    "name": "Romakase", "release": "romakase",
+    "colors": ["#0e1f1b", "#ff6b4a", "#f2b632", "#a9cb46", "#5f8bf0"],
+    "works": [
+      {"id":"omakase", "name":"Omakase", "focus":66.4, "alt":"A handheld console rides a sushi belt on a salmon plate in a dark restaurant"},
+      {"id":"sake-canyon", "name":"Sake Canyon", "focus":60, "alt":"A person with a lantern walks over sandstone waves with the bands of fresh salmon"},
+      {"id":"romakase-last-order", "name":"Last Order", "focus":49, "alt":"A small sushi bar in the rain below an arcade cabinet as tall as a mountain"},
+      {"id":"wasabi-terraces", "name":"Wasabi Terraces", "focus":62, "alt":"Wasabi fields glow at night around a small hut with two red lanterns"},
+      {"id":"romakase-omarchy", "name":"Omarchy", "focus":50, "alt":"The Omarchy wordmark in dark green on curved salmon stripes"}
+    ]
   }
 ]

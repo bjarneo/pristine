@@ -32,7 +32,7 @@ network = cv2.dnn_superres.DnnSuperResImpl_create()
 network.readModel(str(model))
 network.setModel('fsrcnn', 3)
 plates = Path('artworks/romance')
-masters = [Path('artworks/tokyo-night'), Path('artworks/gruvbox'), Path('artworks/rose-pine'), Path('artworks/github-dark'), Path('artworks/github-light'), Path('artworks/ayu-dark'), Path('artworks/ayu-mirage'), Path('artworks/ayu-light')]
+masters = [Path('artworks/tokyo-night'), Path('artworks/gruvbox'), Path('artworks/rose-pine'), Path('artworks/github-dark'), Path('artworks/github-light'), Path('artworks/ayu-dark'), Path('artworks/ayu-mirage'), Path('artworks/ayu-light'), Path('artworks/romakase')]
 
 
 def upscale(source):
@@ -149,7 +149,9 @@ def export(work, destination):
             desktop = master.convert('RGB')
         source = desktop.resize((2048, 1152), Image.Resampling.LANCZOS)
         source.save(f'public/previews/{name}.webp', quality=96, method=5)
-        mobile = portrait(desktop, work)
+        # A crop would cut a wordmark. Such a master has its own phone plate.
+        plate = master_path.with_name(f'{name}-mobile.webp')
+        mobile = Image.open(plate).convert('RGB') if plate.is_file() else portrait(desktop, work)
     else:
         source = Image.open(f'public/previews/{name}.webp')
         if source.size != (2048, 1152):

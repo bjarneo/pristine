@@ -1,6 +1,8 @@
 # Pristine
 
-Explore 213 wallpapers in 49 color schemes. Each scene has a 6144 × 3456 desktop image and a 1620 × 3456 phone image.
+Explore 218 wallpapers in 50 color schemes. Each scene has a 6144 × 3456 desktop image and a 1620 × 3456 phone image.
+
+Romakase has five scenes in the colors of a sushi counter: nori, salmon, egg, wasabi and soy. Omakase shows a handheld console on a sushi belt. The fifth shows the Omarchy wordmark on salmon stripes.
 
 Ayu Dark, Ayu Mirage and Ayu Light have 18 new scenes. Each one looks like a photo and shows one thing that cannot be true. Caldera shows a calm volcano that erupts only in its reflection.
 
@@ -50,4 +52,4 @@ The first 29 collections use JPEG files in `public/wallpapers/`. For a collectio
 
 To generate missing exports, run `uv run scripts/export.py --missing`. The script writes tagged downloads to `.cache/releases/<tag>/`. Attach both JPEGs for each new wallpaper to the matching release before deployment.
 
-The desktop exports use 3× super-resolution. Tokyo Night, Gruvbox, Rosé Pine, both GitHub schemes and the three Ayu schemes use the 6K masters in the matching folders of `artworks/`, for example `artworks/ayu-dark/`. Dot Hands uses the original Omarchy Vantablack artwork with a separate portrait composition.
+The desktop exports use 3× super-resolution. Tokyo Night, Gruvbox, Rosé Pine, both GitHub schemes, the three Ayu schemes and Romakase use the 6K masters in the matching folders of `artworks/`, for example `artworks/ayu-dark/`. Dot Hands uses the original Omarchy Vantablack artwork with a separate portrait composition.
