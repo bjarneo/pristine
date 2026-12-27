@@ -20,7 +20,7 @@ ORDER = [
     'Gruvbox', 'Amber Console', 'Ayu Dark', 'Solarized', 'Evergreen Dark', 'Everforest', 'Romakase', 'Trollsk', 'Zenburn',
     'Kanagawa Dragon', 'Nord', 'One Dark', 'GitHub Dark', 'Darcula', 'Vantablack',
     'Monokai', 'Romance', 'Tokyo Night', 'SynthWave ’84', 'Dracula', 'Palenight', 'Catppuccin',
-    'Lupine', 'Tokyo Night Day', 'Catppuccin Latte', 'Light Owl', 'One Light',
+    'Lupine', 'Romakase Light', 'Tokyo Night Day', 'Catppuccin Latte', 'Light Owl', 'One Light',
     'GitHub Light', 'White', 'Material Lighter', 'Ayu Light', 'Solarized Light',
     'Gruvbox Light', 'Everforest Light', 'Evergreen Light', 'Dayfox', 'PaperColor Light',
     'Kanagawa Lotus', 'Flexoki', 'Rosé Pine Dawn', 'Ayu Mirage',

@@ -520,5 +520,16 @@
       {"id":"wasabi-terraces", "name":"Wasabi Terraces", "focus":62, "alt":"Wasabi fields glow at night around a small hut with two red lanterns"},
       {"id":"romakase-omarchy", "name":"Omarchy", "focus":50, "alt":"The Omarchy wordmark in dark green on curved salmon stripes"}
     ]
+  },
+  {
+    "name": "Romakase Light", "release": "romakase-light",
+    "colors": ["#f9f6ee", "#d8421f", "#946200", "#577412", "#2f5fd0"],
+    "works": [
+      {"id":"romakase-light-omakase", "name":"Omakase", "focus":66.4, "alt":"A handheld console rides a sushi belt on a salmon plate in a bright restaurant in the morning"},
+      {"id":"romakase-light-sake-canyon", "name":"Sake Canyon", "focus":57, "alt":"A person with a yellow backpack walks at sunrise over sandstone waves with the bands of fresh salmon"},
+      {"id":"romakase-light-first-order", "name":"First Order", "focus":47, "alt":"A small sushi bar after the rain below an arcade cabinet as tall as a mountain"},
+      {"id":"romakase-light-wasabi-terraces", "name":"Wasabi Terraces", "focus":58, "alt":"A sun like a giant egg yolk rises behind flooded green terraces with a small hut"},
+      {"id":"romakase-light-omarchy", "name":"Omarchy", "focus":50, "alt":"The Omarchy wordmark in dark green on rice white with curved salmon stripes"}
+    ]
   }
 ]
