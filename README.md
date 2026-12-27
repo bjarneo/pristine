@@ -12,7 +12,7 @@ Rosé Pine has six new scenes in violet, dusty rose, soft gold and pine teal. Bo
 
 Gruvbox has six new scenes with film grain, rust and fog. Firewatch looks across layers of pine forest at sunset.
 
-Tokyo Night has six new scenes in indigo, cyan, lavender, coral and orange. Arterial follows an expressway to Tokyo Tower.
+Tokyo Night has six new scenes in indigo, periwinkle, cyan, lavender and coral. Visitor shows a quiet giant in the fog behind the city. Kitsune shows a white fox under shrine gates.
 
 Romance pairs plum, cherry red and warm gold with four pixel art scenes. Heartfire is a still frame of the Heartfire visualizer of Music.
 
