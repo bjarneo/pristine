@@ -531,5 +531,16 @@
       {"id":"romakase-light-wasabi-terraces", "name":"Wasabi Terraces", "focus":58, "alt":"A sun like a giant egg yolk rises behind flooded green terraces with a small hut"},
       {"id":"romakase-light-omarchy", "name":"Omarchy", "focus":50, "alt":"The Omarchy wordmark in dark green on rice white with curved salmon stripes"}
     ]
+  },
+  {
+    "name": "Sakura", "release": "sakura",
+    "colors": ["#e85f6f", "#f29b9a", "#d9a56c", "#e8c099", "#853641"],
+    "works": [
+      {"id":"elder", "name":"Elder", "focus":50, "alt":"A colossal weeping cherry tree glows on a dark hill above a person with a paper lantern"},
+      {"id":"raft", "name":"Raft", "focus":70, "alt":"An empty wooden boat with an oil lamp rests among cherry petals in a castle moat at night"},
+      {"id":"teahouse", "name":"Teahouse", "focus":44, "alt":"A tea house and a cherry tree stand on a rock pillar above a sea of rose fog"},
+      {"id":"ember-moon", "name":"Ember Moon", "focus":50, "alt":"An enormous salmon moon stands behind a snow peak above a valley of cherry trees"},
+      {"id":"wanderer", "name":"Wanderer", "focus":44, "alt":"A traveler in a straw hat looks into bright mist between old cherry trees"}
+    ]
   }
 ]
