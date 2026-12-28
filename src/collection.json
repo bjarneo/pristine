@@ -542,5 +542,17 @@
       {"id":"ember-moon", "name":"Ember Moon", "focus":50, "alt":"An enormous salmon moon stands behind a snow peak above a valley of cherry trees"},
       {"id":"wanderer", "name":"Wanderer", "focus":44, "alt":"A traveler in a straw hat looks into bright mist between old cherry trees"}
     ]
+  },
+  {
+    "name": "Aura", "release": "aura",
+    "colors": ["#8be9fd", "#ffafcc", "#d2b6f2", "#9ec5ff", "#363a4e"],
+    "works": [
+      {"id":"moonfall", "name":"Moonfall", "focus":46, "alt":"A black eclipse with a cyan ring drops a veil of light into a dark rock valley beside a lone person"},
+      {"id":"swell", "name":"Swell", "focus":38, "alt":"A wave of obsidian and black silk curls around a pink glow above a lone person"},
+      {"id":"threshold", "name":"Threshold", "focus":62, "alt":"A narrow cut in a dark rock wall lets out cyan light and pink smoke around a small person"},
+      {"id":"siren", "name":"Siren", "focus":59, "alt":"A colossal cracked marble face with closed eyes lies in a black sea at night"},
+      {"id":"overhead", "name":"Overhead", "focus":61, "alt":"A person climbs a long rope ladder to a black ocean that hangs in the sky"},
+      {"id":"nautilus", "name":"Nautilus", "focus":50, "alt":"A pink spiral of smoke turns around a small crescent moon above dark hills with one leafless tree"}
+    ]
   }
 ]

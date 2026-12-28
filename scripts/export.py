@@ -32,7 +32,7 @@ network = cv2.dnn_superres.DnnSuperResImpl_create()
 network.readModel(str(model))
 network.setModel('fsrcnn', 3)
 plates = Path('artworks/romance')
-masters = [Path('artworks/tokyo-night'), Path('artworks/gruvbox'), Path('artworks/rose-pine'), Path('artworks/github-dark'), Path('artworks/github-light'), Path('artworks/ayu-dark'), Path('artworks/ayu-mirage'), Path('artworks/ayu-light'), Path('artworks/romakase'), Path('artworks/romakase-light'), Path('artworks/sakura')]
+masters = [Path('artworks/tokyo-night'), Path('artworks/gruvbox'), Path('artworks/rose-pine'), Path('artworks/github-dark'), Path('artworks/github-light'), Path('artworks/ayu-dark'), Path('artworks/ayu-mirage'), Path('artworks/ayu-light'), Path('artworks/romakase'), Path('artworks/romakase-light'), Path('artworks/sakura'), Path('artworks/aura')]
 
 
 def upscale(source):
