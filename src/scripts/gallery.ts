@@ -1,5 +1,5 @@
 import schemes from '../collection.json';
-import { downloadUrl, themeLink } from '../themes';
+import { downloadUrl, themePage, themeSource } from '../themes';
 
 const viewer = document.querySelector('main')!;
 const heading = document.querySelector('h1')!;
@@ -16,7 +16,7 @@ const filmstrip = document.querySelector<HTMLElement>('.frames')!;
 const frameTemplate = filmstrip.querySelector<HTMLButtonElement>('.frame')!;
 const tiles = [...library.querySelectorAll<HTMLButtonElement>('[data-id]')];
 const downloads = [...document.querySelectorAll<HTMLAnchorElement>('#downloads a')];
-const [desktop, ultrawide, superUltrawide, mobile, theme] = downloads;
+const [desktop, ultrawide, superUltrawide, mobile, page, source] = downloads;
 let scene = document.querySelector('picture')!;
 let scheme = 0;
 let index = 0;
@@ -83,10 +83,11 @@ function commitSelection(group: number, position: number) {
   if (scheme !== group) {
     picker.querySelector('.scheme-name')!.textContent = name;
     picker.setAttribute('aria-label', `Color scheme: ${name}`);
-    const link = themeLink(name);
-    theme.href = link.href;
-    theme.querySelector('span')!.firstChild!.textContent = link.label;
-    theme.querySelector('small')!.textContent = link.detail;
+    for (const [row, link] of [[page, themePage(name)], [source, themeSource(name)]] as const) {
+      row.href = link.href;
+      row.querySelector('span')!.firstChild!.textContent = link.label;
+      row.querySelector('small')!.textContent = link.detail;
+    }
     picker.querySelector('.palette')!.replaceWith(options[group].querySelector('.palette')!.cloneNode(true));
     options.forEach((button, i) => button.setAttribute('aria-pressed', String(i === group)));
     filmstrip.replaceChildren(...works.map(work => {

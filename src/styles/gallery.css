@@ -259,6 +259,7 @@ h2 { font-size: clamp(28px, 3vw, 44px); letter-spacing: -.04em; }
 section + section { margin-top: 40px; }
 .scheme-row { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; margin: 6px 0 10px; }
 h3 { gap: 14px; font-size: 20px; letter-spacing: -.025em; }
+.theme-links { display: flex; gap: 20px; }
 .scheme-row a {
   display: inline-flex;
   align-items: center;
@@ -331,7 +332,10 @@ h3 { gap: 14px; font-size: 20px; letter-spacing: -.025em; }
   section + section { margin-top: 26px; }
 }
 @media (max-width: 450px) {
-  .scheme-row a { font-size: 12px; gap: 2px; }
+  .theme-links { gap: 12px; }
+  .scheme-row a { font-size: 12px; }
+  .scheme-row a svg { display: none; }
+  .scheme-row .palette i { width: 9px; height: 9px; }
   .scheme-row h3 { gap: 8px; }
   header { grid-template-columns: auto minmax(0, 1fr) 84px; column-gap: 6px; }
   nav { gap: 4px; }
@@ -345,7 +349,6 @@ h3 { gap: 14px; font-size: 20px; letter-spacing: -.025em; }
 }
 @media (max-width: 379px) {
   .scheme-row h3 { font-size: 15px; }
-  .scheme-row .palette i { width: 9px; height: 9px; }
   :root { --gutter: 14px; }
   #download .down { display: none; }
   #scheme { padding-inline: 6px; gap: 4px; font-size: 12px; line-height: 1.1; }
@@ -375,6 +378,7 @@ h3 { gap: 14px; font-size: 20px; letter-spacing: -.025em; }
   #download { font-size: 0; gap: 0; padding: 0; width: 44px; height: 44px; }
   #download .down { display: none; }
   .menu { max-height: calc(100dvh - 90px); }
+  #downloads { max-height: calc(100dvh - 140px); }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::after { transition: none !important; animation-duration: 0s !important; }

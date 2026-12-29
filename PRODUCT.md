@@ -22,7 +22,7 @@ Show one wallpaper at a time. Offer a grid to compare the collection. Provide a 
 
 Offer four wallpapers per scheme. Sakura has five wallpapers. Trollsk, Romakase and Romakase Light add a fifth wallpaper with the Omarchy wordmark. Aura, Ayu Dark, Ayu Light, Ayu Mirage, GitHub Dark, GitHub Light, Gruvbox, Kaiju, Rosé Pine and Tokyo Night have six wallpapers each. Omarchy is a collection of 27 wallpapers in many styles, and each one shows the word おまかせ in one column. Show all schemes or filter by light or dark mode. Provide 6K desktop downloads.
 
-Link each color scheme to its Omarchy theme on GitHub. The Omarchy collection links to omarchy.org. Each repository includes a workspace 6 preview and a matching intro for each desktop wallpaper.
+Link each color scheme to its page on themes.omarchy.org and to its repository on GitHub. The Omarchy collection links to the start pages of themes.omarchy.org and omarchy.org. Kaiju links to the start page of themes.omarchy.org until its page is live. Each repository includes a workspace 6 preview and a matching intro for each desktop wallpaper.
 
 ## Brand Commitments
 

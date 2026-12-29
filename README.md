@@ -30,7 +30,7 @@ Ethereal Dark and Ethereal Light pair midnight blue and peach with eight scenes 
 
 Fire Goat Dark and Fire Goat Light celebrate the 2027 Lunar New Year. Each collection includes four scenes inspired by Chinese art and craft.
 
-Choose a scheme or open **Grid**. Use the arrow keys or swipe to change scenes. Press `F` for a clean preview. Open **Download** to save a wallpaper for a desktop, an ultrawide screen or a phone. The same menu links to its Omarchy theme on GitHub.
+Choose a scheme or open **Grid**. Use the arrow keys or swipe to change scenes. Press `F` for a clean preview. Open **Download** to save a wallpaper for a desktop, an ultrawide screen or a phone. The same menu links to its Omarchy theme on [themes.omarchy.org](https://themes.omarchy.org/) and to the theme repository on GitHub.
 
 Select **All**, **Light**, or **Dark** in the scheme menu or grid. Both views share the same filter.
 

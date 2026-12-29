@@ -7,16 +7,24 @@ export function downloadUrl(scheme: { release?: string }, id: string, format: '6
   return `${base}/${id}-${format}.jpg`;
 }
 
-function themeUrl(name: string) {
+function themeSlug(name: string) {
   const slug = name.toLowerCase().normalize('NFD').replace(/\p{M}/gu, '').replace(/[^a-z0-9]+/g, '-');
   const unversioned = slug === 'trollsk' || slug === 'romance' || slug === 'sakura' || slug === 'aura' || slug === 'kaiju' || slug.startsWith('romakase') || slug.startsWith('fire-goat-');
-  const suffix = unversioned ? '' : slug === 'tokyo-night' ? '-v3' : '-v2';
-  return `https://github.com/bjarneo/omarchy-${slug}${suffix}-theme`;
+  return `${slug}${unversioned ? '' : slug === 'tokyo-night' ? '-v3' : '-v2'}`;
+}
+
+// These collections have no page on themes.omarchy.org. They link to its start page.
+const unlisted = ['Omarchy', 'Kaiju'];
+
+export function themePage(name: string) {
+  return unlisted.includes(name)
+    ? { href: 'https://themes.omarchy.org/', label: 'Omarchy themes', detail: 'themes.omarchy.org' }
+    : { href: `https://themes.omarchy.org/themes/${themeSlug(name)}`, label: 'Omarchy theme', detail: 'themes.omarchy.org' };
 }
 
 // The Omarchy collection has no theme repository. It links to the Omarchy site.
-export function themeLink(name: string) {
+export function themeSource(name: string) {
   return name === 'Omarchy'
-    ? { href: 'https://omarchy.org/', label: 'Omarchy', detail: 'Visit omarchy.org' }
-    : { href: themeUrl(name), label: 'Omarchy theme', detail: 'View on GitHub' };
+    ? { href: 'https://omarchy.org/', label: 'Omarchy', detail: 'omarchy.org' }
+    : { href: `https://github.com/bjarneo/omarchy-${themeSlug(name)}-theme`, label: 'GitHub', detail: 'Theme repository' };
 }

@@ -278,7 +278,7 @@ The scheme menu opens 12px below the selector. A check marks the current scheme.
 
 The desktop caption shows a monitor, `6144 × 3456` and the `6K` label. The portrait caption shows a phone and `1620 × 3456`. Download offers both JPG formats for either crop. Each file row pairs a device icon with a format label, dimensions and a download icon.
 
-The last row links to the selected Omarchy theme on GitHub. An external arrow distinguishes the repository link from the file downloads. The same link sits beside each scheme in the grid.
+The last two rows link to the selected Omarchy theme on themes.omarchy.org and to its repository on GitHub. An external arrow distinguishes these links from the file downloads. The same two links sit beside each scheme in the grid. At widths up to 450px, the grid links show no arrow.
 
 ### Filmstrip and grid
 
