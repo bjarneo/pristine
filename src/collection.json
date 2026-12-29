@@ -554,5 +554,38 @@
       {"id":"overhead", "name":"Overhead", "focus":61, "alt":"A person climbs a long rope ladder to a black ocean that hangs in the sky"},
       {"id":"nautilus", "name":"Nautilus", "focus":50, "alt":"A pink spiral of smoke turns around a small crescent moon above dark hills with one leafless tree"}
     ]
+  },
+  {
+    "name": "Omarchy", "release": "omarchy",
+    "colors": ["#e2452e", "#f2a23c", "#3fd68a", "#ff4f9a", "#1a1b26"],
+    "works": [
+      {"id":"omakase-ink", "name":"Ink", "focus":72.5, "light":true, "alt":"The signs おまかせ in black brush strokes in front of a giant red sun above ink wash mountains with one small traveler"},
+      {"id":"omakase-lanterns", "name":"Lanterns", "focus":35, "alt":"Four glowing paper lanterns with the signs おまかせ hang in a foggy cedar forest beside mossy stone stairs"},
+      {"id":"omakase-blade", "name":"Blade", "focus":62.5, "alt":"The signs おまかせ are engraved in the layered steel of a chef knife in a dark kitchen"},
+      {"id":"omakase-stack", "name":"Stack", "focus":66, "alt":"Four old monitors with the signs おまかせ in green light stand on each other in a raked rock garden at night"},
+      {"id":"omakase-alley", "name":"Alley", "focus":58.5, "alt":"A tall pink and cyan neon sign with the signs おまかせ shines in a rainy narrow alley"},
+      {"id":"omakase-print", "name":"Print", "focus":13.2, "alt":"A woodblock print of a small restaurant above the sea at sunset with the signs おまかせ on a red panel"},
+      {"id":"omakase-monster", "name":"Monster", "focus":86.8, "alt":"A giant monster with antlers rises behind a city in a black and white film with the red title おまかせ"},
+      {"id":"omakase-rooftop", "name":"Rooftop", "focus":74, "alt":"A chef with headphones sits on a roof at dusk beside a red sign tower with the signs おまかせ"},
+      {"id":"omakase-summer", "name":"Summer", "focus":24, "light":true, "alt":"A white banner with the signs おまかせ stands beside a small food stand above a blue bay and a giant cloud"},
+      {"id":"omakase-cat", "name":"Cat", "focus":68, "alt":"A serious calico cat in a chef hat waits behind a counter with one rice ball and the signs おまかせ on a wooden plank"},
+      {"id":"omakase-mecha", "name":"Mecha", "focus":55, "alt":"A giant old robot drinks tea at sunset beside a red shield with the signs おまかせ"},
+      {"id":"omakase-citypop", "name":"City Pop", "focus":76, "alt":"A white tower with the signs おまかせ in pink neon stands between palm trees behind a still pool at dusk"},
+      {"id":"omakase-manga", "name":"Manga", "focus":86.8, "light":true, "alt":"An old chef with a red scarf stands in a stormy field beside the signs おまかせ in black ink"},
+      {"id":"omakase-chrome", "name":"Chrome", "focus":64, "alt":"The signs おまかせ in liquid chrome float above smooth dark violet waves with one tiny person"},
+      {"id":"omakase-papercut", "name":"Papercut", "focus":67, "alt":"Layers of cut paper form a cave of teal waves around the signs おまかせ in dark red"},
+      {"id":"omakase-airbrush", "name":"Airbrush", "focus":41, "alt":"The signs おまかせ in melted red lacquer stand on a checkered floor below a giant pale planet"},
+      {"id":"omakase-smoke", "name":"Smoke", "focus":72, "alt":"White incense smoke rises from a black bowl and forms the signs おまかせ"},
+      {"id":"omakase-wave", "name":"Wave", "focus":86.8, "light":true, "alt":"A great wave of blue ribbons curls around a red sun beside the signs おまかせ"},
+      {"id":"omakase-amber", "name":"Amber", "focus":66, "alt":"An old terminal shows the signs おまかせ in amber light on a desk beside a rainy window"},
+      {"id":"omakase-keycaps", "name":"Keycaps", "focus":58.5, "alt":"Four salmon orange keys with the signs おまかせ on a dark blank keyboard"},
+      {"id":"omakase-floppy", "name":"Floppy", "focus":59.7, "light":true, "alt":"Four floppy disks with the signs おまかせ balance on each other on a pink and teal backdrop"},
+      {"id":"omakase-arcade", "name":"Arcade", "focus":52, "alt":"One arcade machine with the signs おまかせ in orange neon stands alone in a dark hall"},
+      {"id":"omakase-mainframe", "name":"Mainframe", "focus":65, "alt":"Four lit buttons with the signs おまかせ on a column in a computer room of the 1970s"},
+      {"id":"omakase-pixel", "name":"Pixel", "focus":86.6, "alt":"A pixel art restaurant in the snow at night beside a red banner with the signs おまかせ"},
+      {"id":"omakase-vector", "name":"Vector", "focus":80, "alt":"The signs おまかせ glow above a wireframe sea with a striped sun, like a video tape of the 1980s"},
+      {"id":"omakase-cassette", "name":"Cassette", "focus":65, "light":true, "alt":"A clear music cassette with the signs おまかせ on its label stands in beach sand"},
+      {"id":"omakase-vending", "name":"Vending", "focus":56, "alt":"A lone vending machine with the signs おまかせ lights the snow in front of one person at dusk"}
+    ]
   }
 ]

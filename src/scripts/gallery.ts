@@ -1,5 +1,5 @@
 import schemes from '../collection.json';
-import { downloadUrl, themeUrl } from '../themes';
+import { downloadUrl, themeLink } from '../themes';
 
 const viewer = document.querySelector('main')!;
 const heading = document.querySelector('h1')!;
@@ -79,11 +79,14 @@ function select(group: number, position: number) {
 function commitSelection(group: number, position: number) {
   const { works, name, light } = schemes[group];
   const work = works[position];
-  viewer.classList.toggle('light-art', !!light);
+  viewer.classList.toggle('light-art', !!light || ('light' in work && !!work.light));
   if (scheme !== group) {
     picker.querySelector('.scheme-name')!.textContent = name;
     picker.setAttribute('aria-label', `Color scheme: ${name}`);
-    theme.href = themeUrl(name);
+    const link = themeLink(name);
+    theme.href = link.href;
+    theme.querySelector('span')!.firstChild!.textContent = link.label;
+    theme.querySelector('small')!.textContent = link.detail;
     picker.querySelector('.palette')!.replaceWith(options[group].querySelector('.palette')!.cloneNode(true));
     options.forEach((button, i) => button.setAttribute('aria-pressed', String(i === group)));
     filmstrip.replaceChildren(...works.map(work => {
@@ -97,6 +100,8 @@ function commitSelection(group: number, position: number) {
   index = position;
   heading.textContent = work.name;
   Array.from(filmstrip.children).forEach((button, i) => button.setAttribute('aria-current', String(i === index)));
+  const frame = filmstrip.children[index] as HTMLElement;
+  filmstrip.scrollLeft = frame.offsetLeft - (filmstrip.clientWidth - frame.offsetWidth) / 2;
   desktop.href = downloadUrl(schemes[group], work.id, '6k');
   mobile.href = downloadUrl(schemes[group], work.id, 'mobile');
   history.replaceState(null, '', `#${work.id}`);

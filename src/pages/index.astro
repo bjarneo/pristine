@@ -4,10 +4,11 @@ import '../styles/gallery.css';
 import Icon from '../components/Icon.astro';
 import ModeFilter from '../components/ModeFilter.astro';
 import schemes from '../collection.json';
-import { downloadUrl, themeUrl } from '../themes';
+import { downloadUrl, themeLink } from '../themes';
 
 const [first] = schemes;
 const [cover] = first.works;
+const firstTheme = themeLink(first.name);
 const count = schemes.reduce((sum, scheme) => sum + scheme.works.length, 0);
 ---
 <!doctype html>
@@ -82,8 +83,8 @@ const count = schemes.reduce((sum, scheme) => sum + scheme.works.length, 0);
             <a href={downloadUrl(first, cover.id, 'mobile')} download>
               <Icon name="phone" size={22} /><span>Mobile <small>1620 × 3456 · JPG</small></span><Icon name="download" size={17} />
             </a>
-            <a id="theme-link" href={themeUrl(first.name)} target="_blank" rel="noopener noreferrer">
-              <Icon name="repository" size={22} /><span>Omarchy theme<small>View on GitHub</small></span><Icon name="external" size={17} />
+            <a id="theme-link" href={firstTheme.href} target="_blank" rel="noopener noreferrer">
+              <Icon name="repository" size={22} /><span>{firstTheme.label}<small>{firstTheme.detail}</small></span><Icon name="external" size={17} />
             </a>
           </div>
         </div>
@@ -102,8 +103,8 @@ const count = schemes.reduce((sum, scheme) => sum + scheme.works.length, 0);
         <section>
           <div class="scheme-row">
             <h3>{scheme.name} <span class="palette" aria-hidden="true">{scheme.colors.map(color => <i style={`background:${color}`}></i>)}</span></h3>
-            <a href={themeUrl(scheme.name)} target="_blank" rel="noopener noreferrer" aria-label={`${scheme.name} Omarchy theme on GitHub`}>
-              Omarchy theme <Icon name="external" size={16} />
+            <a href={themeLink(scheme.name).href} target="_blank" rel="noopener noreferrer" aria-label={scheme.name === 'Omarchy' ? 'Visit omarchy.org' : `${scheme.name} Omarchy theme on GitHub`}>
+              {themeLink(scheme.name).label} <Icon name="external" size={16} />
             </a>
           </div>
           <div class="tiles">
