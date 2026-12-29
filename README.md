@@ -1,6 +1,8 @@
 # Pristine
 
-Explore 261 wallpapers in 54 collections. Each scene has a 6144 × 3456 desktop image and a 1620 × 3456 phone image.
+Explore 267 wallpapers in 55 collections. Each scene has a 6144 × 3456 desktop image and a 1620 × 3456 phone image.
+
+Kaiju has six scenes with one original sea monster in black, bone white and red. The styles are an old monster film, a woodblock print, a cel film, brush ink, pixel art and dark surrealism. Each scene shows the Omarchy wordmark as a column of letters.
 
 Omarchy has 27 scenes for the word omakase. Each scene shows the signs お, ま, か and せ in one column. The styles go from ink, film and anime to surreal waves and retro computers.
 
@@ -58,4 +60,4 @@ The first 29 collections use JPEG files in `public/wallpapers/`. For a collectio
 
 To generate missing exports, run `uv run scripts/export.py --missing`. The script writes tagged downloads to `.cache/releases/<tag>/`. Attach both JPEGs for each new wallpaper to the matching release before deployment.
 
-The desktop exports use 3× super-resolution. Tokyo Night, Gruvbox, Rosé Pine, both GitHub schemes, the three Ayu schemes, both Romakase schemes, Sakura, Aura and Omarchy use the 6K masters in the matching folders of `artworks/`, for example `artworks/ayu-dark/`. Dot Hands uses the original Omarchy Vantablack artwork with a separate portrait composition.
+The desktop exports use 3× super-resolution. Tokyo Night, Gruvbox, Rosé Pine, both GitHub schemes, the three Ayu schemes, both Romakase schemes, Sakura, Aura, Omarchy and Kaiju use the 6K masters in the matching folders of `artworks/`, for example `artworks/ayu-dark/`. Dot Hands uses the original Omarchy Vantablack artwork with a separate portrait composition.

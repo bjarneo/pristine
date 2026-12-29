@@ -19,7 +19,7 @@ from PIL import Image, ImageDraw, ImageFont
 ORDER = [
     'Gruvbox', 'Amber Console', 'Ayu Dark', 'Solarized', 'Evergreen Dark', 'Everforest', 'Romakase', 'Trollsk', 'Zenburn',
     'Kanagawa Dragon', 'Nord', 'One Dark', 'GitHub Dark', 'Darcula', 'Vantablack',
-    'Monokai', 'Sakura', 'Romance', 'Aura', 'Tokyo Night', 'SynthWave ’84', 'Dracula', 'Palenight', 'Catppuccin',
+    'Monokai', 'Sakura', 'Romance', 'Aura', 'Tokyo Night', 'Kaiju', 'SynthWave ’84', 'Dracula', 'Palenight', 'Catppuccin',
     'Lupine', 'Romakase Light', 'Tokyo Night Day', 'Catppuccin Latte', 'Light Owl', 'One Light',
     'GitHub Light', 'White', 'Material Lighter', 'Ayu Light', 'Solarized Light',
     'Gruvbox Light', 'Everforest Light', 'Evergreen Light', 'Dayfox', 'PaperColor Light',

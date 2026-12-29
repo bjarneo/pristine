@@ -587,5 +587,17 @@
       {"id":"omakase-cassette", "name":"Cassette", "focus":65, "light":true, "alt":"A clear music cassette with the signs おまかせ on its label stands in beach sand"},
       {"id":"omakase-vending", "name":"Vending", "focus":56, "alt":"A lone vending machine with the signs おまかせ lights the snow in front of one person at dusk"}
     ]
+  },
+  {
+    "name": "Kaiju", "release": "kaiju",
+    "colors": ["#e5484d", "#ddd6ca", "#e8834f", "#7d7671", "#121111"],
+    "works": [
+      {"id":"kaiju-film", "name":"Film", "focus":43.5, "alt":"A colossal sea monster with antlers stands in searchlights in the harbor of a black and white film beside the red Omarchy wordmark"},
+      {"id":"kaiju-print", "name":"Print", "focus":43.5, "alt":"A woodblock print of a colossal sea monster in front of a red sun with great waves, small boats and the Omarchy wordmark on a red panel"},
+      {"id":"kaiju-cel", "name":"Cel", "focus":66, "alt":"A motorcycle rider on an empty highway looks at a colossal sea monster above a burning city beside the Omarchy wordmark in red neon"},
+      {"id":"kaiju-ink", "name":"Ink", "focus":66, "alt":"A colossal sea monster in white brush strokes bends its neck in front of a red sun above a small traveler beside the Omarchy wordmark"},
+      {"id":"kaiju-pixel", "name":"Pixel", "focus":44.5, "alt":"A pixel art sea monster with antlers walks behind a dark city in front of a red moon beside the Omarchy wordmark"},
+      {"id":"kaiju-abyss", "name":"Abyss", "focus":42, "alt":"A colossal sea monster in a cloak of black silk stands in front of a red moon above a lone person beside the red Omarchy wordmark"}
+    ]
   }
 ]
