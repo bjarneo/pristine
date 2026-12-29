@@ -30,7 +30,7 @@ Ethereal Dark and Ethereal Light pair midnight blue and peach with eight scenes 
 
 Fire Goat Dark and Fire Goat Light celebrate the 2027 Lunar New Year. Each collection includes four scenes inspired by Chinese art and craft.
 
-Choose a scheme or open **Grid**. Use the arrow keys or swipe to change scenes. Press `F` for a clean preview. Open **Download** to save a wallpaper or visit its Omarchy theme on GitHub.
+Choose a scheme or open **Grid**. Use the arrow keys or swipe to change scenes. Press `F` for a clean preview. Open **Download** to save a wallpaper for a desktop, an ultrawide screen or a phone. The same menu links to its Omarchy theme on GitHub.
 
 Select **All**, **Light**, or **Dark** in the scheme menu or grid. Both views share the same filter.
 
@@ -57,6 +57,8 @@ Astro builds the static site in `dist/`. The Pages workflow uses the repository 
 `src/collection.json` defines each palette, scene, description and portrait focus. The gallery loads WebP previews from `public/previews/`.
 
 The first 29 collections use JPEG files in `public/wallpapers/`. For a collection with a `release` tag, Pristine links directly to the corresponding GitHub release assets. This keeps the site within the GitHub Pages size limit.
+
+Each wallpaper also has two wide files: 5160 × 2160 for 21:9 screens and 7680 × 2160 for 32:9 screens. The original wallpaper stays in the center at full height, and the scene continues on both sides. All wide files are assets of the `ultrawide` release. Their names end with `-21x9.jpg` and `-32x9.jpg`.
 
 To generate missing exports, run `uv run scripts/export.py --missing`. The script writes tagged downloads to `.cache/releases/<tag>/`. Attach both JPEGs for each new wallpaper to the matching release before deployment.
 

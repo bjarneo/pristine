@@ -1,7 +1,9 @@
-export function downloadUrl(scheme: { release?: string }, id: string, format: '6k' | 'mobile') {
-  const base = scheme.release
-    ? `https://github.com/bjarneo/pristine/releases/download/${scheme.release}`
-    : './wallpapers';
+const releases = 'https://github.com/bjarneo/pristine/releases/download';
+
+// One release holds the wide files of all collections.
+export function downloadUrl(scheme: { release?: string }, id: string, format: '6k' | 'mobile' | '21x9' | '32x9') {
+  const release = format.includes('x') ? 'ultrawide' : scheme.release;
+  const base = release ? `${releases}/${release}` : './wallpapers';
   return `${base}/${id}-${format}.jpg`;
 }
 

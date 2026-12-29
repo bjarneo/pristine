@@ -16,7 +16,7 @@ const filmstrip = document.querySelector<HTMLElement>('.frames')!;
 const frameTemplate = filmstrip.querySelector<HTMLButtonElement>('.frame')!;
 const tiles = [...library.querySelectorAll<HTMLButtonElement>('[data-id]')];
 const downloads = [...document.querySelectorAll<HTMLAnchorElement>('#downloads a')];
-const [desktop, mobile, theme] = downloads;
+const [desktop, ultrawide, superUltrawide, mobile, theme] = downloads;
 let scene = document.querySelector('picture')!;
 let scheme = 0;
 let index = 0;
@@ -103,6 +103,8 @@ function commitSelection(group: number, position: number) {
   const frame = filmstrip.children[index] as HTMLElement;
   filmstrip.scrollLeft = frame.offsetLeft - (filmstrip.clientWidth - frame.offsetWidth) / 2;
   desktop.href = downloadUrl(schemes[group], work.id, '6k');
+  ultrawide.href = downloadUrl(schemes[group], work.id, '21x9');
+  superUltrawide.href = downloadUrl(schemes[group], work.id, '32x9');
   mobile.href = downloadUrl(schemes[group], work.id, 'mobile');
   history.replaceState(null, '', `#${work.id}`);
   document.title = `${work.name} · ${name} | Pristine`;

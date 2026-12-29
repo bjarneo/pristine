@@ -17,7 +17,7 @@ const count = schemes.reduce((sum, scheme) => sum + scheme.works.length, 0);
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="theme-color" content="#111110" />
-    <meta name="description" content={`Explore ${count} wallpapers in ${schemes.length} color schemes, from Gruvbox to Nord. Download 6K desktop and portrait mobile versions.`} />
+    <meta name="description" content={`Explore ${count} wallpapers in ${schemes.length} color schemes, from Gruvbox to Nord. Download 6K desktop, ultrawide and portrait mobile versions.`} />
     <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
     <title>Pristine | 6K wallpapers by color scheme</title>
   </head>
@@ -79,6 +79,12 @@ const count = schemes.reduce((sum, scheme) => sum + scheme.works.length, 0);
           <div id="downloads" class="menu" hidden>
             <a href={downloadUrl(first, cover.id, '6k')} download>
               <Icon name="monitor" size={22} /><span>Desktop <small>6144 × 3456 · JPG</small></span><Icon name="download" size={17} />
+            </a>
+            <a href={downloadUrl(first, cover.id, '21x9')} download>
+              <Icon name="monitor" size={22} /><span>Ultrawide 21:9 <small>5160 × 2160 · JPG</small></span><Icon name="download" size={17} />
+            </a>
+            <a href={downloadUrl(first, cover.id, '32x9')} download>
+              <Icon name="monitor" size={22} /><span>Super ultrawide 32:9 <small>7680 × 2160 · JPG</small></span><Icon name="download" size={17} />
             </a>
             <a href={downloadUrl(first, cover.id, 'mobile')} download>
               <Icon name="phone" size={22} /><span>Mobile <small>1620 × 3456 · JPG</small></span><Icon name="download" size={17} />
