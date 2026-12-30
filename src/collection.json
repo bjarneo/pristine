@@ -599,5 +599,25 @@
       {"id":"kaiju-pixel", "name":"Pixel", "focus":44.5, "alt":"A pixel art sea monster with antlers walks behind a dark city in front of a red moon beside the Omarchy wordmark"},
       {"id":"kaiju-abyss", "name":"Abyss", "focus":42, "alt":"A colossal sea monster in a cloak of black silk stands in front of a red moon above a lone person beside the red Omarchy wordmark"}
     ]
+  },
+  {
+    "name": "Medusa", "release": "medusa",
+    "colors": ["#8d8dc9", "#b7d2b2", "#82bb7c", "#cd98cd", "#051305"],
+    "works": [
+      {"id":"medusa-gaze", "name":"Gaze", "focus":65.5, "alt":"A cracked marble face of Medusa with living snakes and one violet eye looks out of the darkness"},
+      {"id":"medusa-cistern", "name":"Cistern", "focus":66, "alt":"A stone head of Medusa lies on its side under a column in a flooded cistern with a violet light in the far arch"},
+      {"id":"medusa-island", "name":"Island", "focus":61, "alt":"A small ship sails to a dark island with the shape of the head of Medusa under a cloudy sky"},
+      {"id":"medusa-coil", "name":"Coil", "focus":62, "alt":"The thick coils of a giant snake with dark green scales cross each other in pale mist"},
+      {"id":"medusa-garden", "name":"Garden", "focus":71, "alt":"Stone soldiers with shields stand in a ruined temple street in front of a small figure in violet light"},
+      {"id":"medusa-shield", "name":"Shield", "focus":67.7, "alt":"A round bronze shield on temple steps shows the face of Medusa with snakes"},
+      {"id":"medusa-pegasus", "name":"Pegasus", "focus":62.5, "alt":"A black winged horse rises from dark water between ruined temple columns"},
+      {"id":"medusa-gaze-characters", "name":"Gaze Characters", "focus":65.5, "alt":"Green and violet terminal characters draw this scene: a cracked marble face of Medusa with living snakes and one violet eye looks out of the darkness"},
+      {"id":"medusa-cistern-characters", "name":"Cistern Characters", "focus":66, "alt":"Green and violet terminal characters draw this scene: a stone head of Medusa lies on its side under a column in a flooded cistern with a violet light in the far arch"},
+      {"id":"medusa-island-characters", "name":"Island Characters", "focus":61, "alt":"Green and violet terminal characters draw this scene: a small ship sails to a dark island with the shape of the head of Medusa under a cloudy sky"},
+      {"id":"medusa-coil-characters", "name":"Coil Characters", "focus":62, "alt":"Green and violet terminal characters draw this scene: the thick coils of a giant snake with dark green scales cross each other in pale mist"},
+      {"id":"medusa-garden-characters", "name":"Garden Characters", "focus":71, "alt":"Green and violet terminal characters draw this scene: stone soldiers with shields stand in a ruined temple street in front of a small figure in violet light"},
+      {"id":"medusa-shield-characters", "name":"Shield Characters", "focus":67.7, "alt":"Green and violet terminal characters draw this scene: a round bronze shield on temple steps shows the face of Medusa with snakes"},
+      {"id":"medusa-pegasus-characters", "name":"Pegasus Characters", "focus":62.5, "alt":"Green and violet terminal characters draw this scene: a black winged horse rises from dark water between ruined temple columns"}
+    ]
   }
 ]

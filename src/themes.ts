@@ -9,7 +9,7 @@ export function downloadUrl(scheme: { release?: string }, id: string, format: '6
 
 function themeSlug(name: string) {
   const slug = name.toLowerCase().normalize('NFD').replace(/\p{M}/gu, '').replace(/[^a-z0-9]+/g, '-');
-  const unversioned = slug === 'trollsk' || slug === 'romance' || slug === 'sakura' || slug === 'aura' || slug === 'kaiju' || slug.startsWith('romakase') || slug.startsWith('fire-goat-');
+  const unversioned = slug === 'trollsk' || slug === 'romance' || slug === 'sakura' || slug === 'aura' || slug === 'kaiju' || slug === 'medusa' || slug.startsWith('romakase') || slug.startsWith('fire-goat-');
   return `${slug}${unversioned ? '' : slug === 'tokyo-night' ? '-v3' : '-v2'}`;
 }
 
