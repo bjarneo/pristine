@@ -645,5 +645,17 @@
       {"id":"coffee-day-harvest", "name":"Harvest", "focus":73, "alt":"A white farmhouse stands between rows of coffee bushes in pale fog behind a branch with red cherries"},
       {"id":"coffee-day-corner", "name":"Corner", "focus":82, "alt":"A very small coffee house with a linen awning and one table stands in an old street above the sea"}
     ]
+  },
+  {
+    "name": "Elysian", "release": "elysian",
+    "colors": ["#65e0a5", "#e3d260", "#80d16e", "#e86885", "#071209"],
+    "works": [
+      {"id":"elysian-elder", "name":"Elder", "focus":65, "alt":"A tree as large as a cathedral with a glowing mint hollow and stone steps stands in an old green forest"},
+      {"id":"elysian-sleeper", "name":"Sleeper", "focus":57, "alt":"A giant stone face sleeps on its side under moss in a sunbeam, and a small deer stands in front of it"},
+      {"id":"elysian-spring", "name":"Spring", "focus":65, "alt":"Threads of water rise from a glowing round basin between broken columns in a dark forest"},
+      {"id":"elysian-asphodel", "name":"Asphodel", "focus":64, "alt":"A ruined stone arch in a dark forest opens to a golden meadow with pale flowers"},
+      {"id":"elysian-stag", "name":"Stag", "focus":67, "alt":"A large stag with antlers of glowing branches stands in still water between old trees"},
+      {"id":"elysian-canopy", "name":"Canopy", "focus":62, "alt":"A giant tree with a waterfall stands above a forest valley in golden mist"}
+    ]
   }
 ]
