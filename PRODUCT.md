@@ -20,7 +20,7 @@ Show one wallpaper at a time. Offer a grid to compare the collection. Provide a 
 
 ## Capabilities and Constraints
 
-Offer four wallpapers per scheme. Sakura has five wallpapers. Trollsk, Romakase and Romakase Light add a fifth wallpaper with the Omarchy wordmark. Aura, Ayu Dark, Ayu Light, Ayu Mirage, GitHub Dark, GitHub Light, Gruvbox, Kaiju, Rosé Pine and Tokyo Night have six wallpapers each. Medusa has 14 wallpapers: seven scenes, each in a film version and in a version made of terminal characters. Omarchy is a collection of 27 wallpapers in many styles, and each one shows the word おまかせ in one column. Show all schemes or filter by light or dark mode. Provide 6K desktop downloads.
+Offer four wallpapers per scheme. Sakura has five wallpapers. Trollsk, Romakase and Romakase Light add a fifth wallpaper with the Omarchy wordmark. Aura, Ayu Dark, Ayu Light, Ayu Mirage, GitHub Dark, GitHub Light, Gruvbox, Kaiju, Rosé Pine and Tokyo Night have six wallpapers each. Coffee and Coffee Day have seven wallpapers each. Medusa has 14 wallpapers: seven scenes, each in a film version and in a version made of terminal characters. Omarchy is a collection of 27 wallpapers in many styles, and each one shows the word おまかせ in one column. Show all schemes or filter by light or dark mode. Provide 6K desktop downloads.
 
 Link each color scheme to its page on themes.omarchy.org and to its repository on GitHub. The Omarchy collection links to the start pages of themes.omarchy.org and omarchy.org. Kaiju links to the start page of themes.omarchy.org until its page is live. Each repository includes a workspace 6 preview and a matching intro for each desktop wallpaper. In the Medusa repository, only the seven film wallpapers have intros.
 

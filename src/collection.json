@@ -619,5 +619,31 @@
       {"id":"medusa-shield-characters", "name":"Shield Characters", "focus":67.7, "alt":"Green and violet terminal characters draw this scene: a round bronze shield on temple steps shows the face of Medusa with snakes"},
       {"id":"medusa-pegasus-characters", "name":"Pegasus Characters", "focus":62.5, "alt":"Green and violet terminal characters draw this scene: a black winged horse rises from dark water between ruined temple columns"}
     ]
+  },
+  {
+    "name": "Coffee", "release": "coffee",
+    "colors": ["#9a724a", "#c4a64e", "#88ae52", "#c87a5c", "#191410"],
+    "works": [
+      {"id":"coffee-moka", "name":"Moka", "focus":71, "alt":"An old moka pot as large as a mountain stands behind dark pine hills with an orange light at the horizon"},
+      {"id":"coffee-crema", "name":"Crema", "focus":58, "alt":"A giant wave of black coffee with a golden crest rises in front of a hazy moon near a small sailing boat"},
+      {"id":"coffee-pour", "name":"Pour", "focus":63, "alt":"A waterfall of black coffee falls into a dark canyon and breaks into golden foam"},
+      {"id":"coffee-slow-rain", "name":"Slow Rain", "focus":73, "alt":"A cat sleeps on a cushion beside a lamp and a cup of coffee in front of a window with rain at night"},
+      {"id":"coffee-last-call", "name":"Last Call", "focus":78, "alt":"The window of a small coffee bar lights an empty wet street of stone houses at night"},
+      {"id":"coffee-highland", "name":"Highland", "focus":66, "alt":"Smoke rises from a small wooden house on a coffee slope in front of mountains after sunset"},
+      {"id":"coffee-roaster", "name":"Roaster", "focus":56, "alt":"An old coffee roaster glows in a dark brick hall behind a round tray of beans and large sacks"}
+    ]
+  },
+  {
+    "name": "Coffee Day", "release": "coffee-day",
+    "colors": ["#f4ede3", "#8a5a28", "#2a2018", "#d8b98f", "#a8703a"],
+    "works": [
+      {"id":"coffee-day-oasis", "name":"Oasis", "focus":66, "alt":"A giant old porcelain cup lies in a pale desert, and a shallow river of coffee flows out of it"},
+      {"id":"coffee-day-dunes", "name":"Dunes", "focus":62, "alt":"Long swirls of caramel coffee run through pale dunes of milk foam"},
+      {"id":"coffee-day-slow-morning", "name":"Slow Morning", "focus":68, "alt":"A cat lies in the sun on a window bench beside a plant, a cup of coffee and a small record player"},
+      {"id":"coffee-day-carafe", "name":"Carafe", "focus":71, "alt":"Coffee drops into a glass carafe on a stone counter in front of a cream wall in the morning sun"},
+      {"id":"coffee-day-window", "name":"Window", "focus":57, "alt":"A stoneware cup steams on a wooden table beside an old window with light beams"},
+      {"id":"coffee-day-harvest", "name":"Harvest", "focus":73, "alt":"A white farmhouse stands between rows of coffee bushes in pale fog behind a branch with red cherries"},
+      {"id":"coffee-day-corner", "name":"Corner", "focus":82, "alt":"A very small coffee house with a linen awning and one table stands in an old street above the sea"}
+    ]
   }
 ]

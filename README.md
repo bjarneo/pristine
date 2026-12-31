@@ -1,6 +1,8 @@
 # Pristine
 
-Explore 281 wallpapers in 56 collections. Each scene has a 6144 × 3456 desktop image and a 1620 × 3456 phone image.
+Explore 295 wallpapers in 58 collections. Each scene has a 6144 × 3456 desktop image and a 1620 × 3456 phone image.
+
+Coffee and Coffee Day have seven coffee scenes each. Coffee is dark espresso and caramel. Coffee Day is pale milk and cream.
 
 Medusa has seven scenes from the myth of Medusa in near-black green and violet. Each scene has a film version and a version made of terminal characters.
 
@@ -64,4 +66,4 @@ Each wallpaper also has two wide files: 5160 × 2160 for 21:9 screens and 7680 �
 
 To generate missing exports, run `uv run scripts/export.py --missing`. The script writes tagged downloads to `.cache/releases/<tag>/`. Attach both JPEGs for each new wallpaper to the matching release before deployment.
 
-The desktop exports use 3× super-resolution. Tokyo Night, Gruvbox, Rosé Pine, both GitHub schemes, the three Ayu schemes, both Romakase schemes, Sakura, Aura, Omarchy, Kaiju and Medusa use the 6K masters in the matching folders of `artworks/`, for example `artworks/ayu-dark/`. Dot Hands uses the original Omarchy Vantablack artwork with a separate portrait composition.
+The desktop exports use 3× super-resolution. Tokyo Night, Gruvbox, Rosé Pine, both GitHub schemes, the three Ayu schemes, both Romakase schemes, Sakura, Aura, Omarchy, Kaiju, Medusa and both Coffee schemes use the 6K masters in the matching folders of `artworks/`, for example `artworks/ayu-dark/`. Dot Hands uses the original Omarchy Vantablack artwork with a separate portrait composition.
