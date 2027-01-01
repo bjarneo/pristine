@@ -688,5 +688,15 @@
       {"id":"dunes-day-spiral", "name":"Spiral", "focus":61, "alt":"A dune turns into a spiral with a glow in its center in pale morning light"},
       {"id":"dunes-day-manta", "name":"Manta", "focus":66, "alt":"A giant ray glides above the dunes in pale morning light"}
     ]
+  },
+  {
+    "name": "Gruvbox v3", "release": "gruvbox-v3",
+    "colors": ["#ea6962", "#e1875c", "#d8a657", "#a9b665", "#7daea3"],
+    "works": [
+      {"id":"gruvbox-v3-keeper", "name":"Keeper", "focus":62, "alt":"A giant cat with moss and small trees on its back watches the sunset over a river valley, beside an old computer"},
+      {"id":"gruvbox-v3-roots", "name":"Roots", "focus":66, "alt":"An ancient tree holds an old server rack in its roots, and round moss creatures sit in the warm light"},
+      {"id":"gruvbox-v3-evening", "name":"Evening", "focus":80, "alt":"A black cat sits on a utility box and looks at one large cloud above rice fields at dusk"},
+      {"id":"gruvbox-v3-night-shift", "name":"Night Shift", "focus":68, "alt":"A giant cat sleeps around a small radio cabin below a large full moon"}
+    ]
   }
 ]
