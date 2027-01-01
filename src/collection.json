@@ -710,5 +710,18 @@
       {"id":"geiger-scrap-town", "name":"Scrap Town", "focus":55, "alt":"Huts of scrap metal and old buses stand below a broken highway, with ruined towers in the haze"},
       {"id":"geiger-camp", "name":"Camp", "focus":58, "alt":"A small fire burns in an oil drum at an empty camp in a broken high-rise above a ruined city"}
     ]
+  },
+  {
+    "name": "Gameboy", "release": "gameboy", "wide": false,
+    "colors": ["#a6bd3c", "#7a9630", "#35602c", "#0b2210", "#7a1440"],
+    "works": [
+      {"id":"gameboy-press-start", "name":"Press Start", "light":true, "focus":50, "alt":"The word OMARCHY stands above pixel mountains and a dark forest on a title screen with the words PRESS START"},
+      {"id":"gameboy-home-town", "name":"Home Town", "light":true, "focus":33, "alt":"A small pixel town from above, with two houses, round trees, a pond and a cat on the road"},
+      {"id":"gameboy-high-ground", "name":"High Ground", "light":true, "focus":36, "alt":"A striped lighthouse and trees stand on a floating island with a waterfall, above pixel clouds"},
+      {"id":"gameboy-pocket", "name":"Pocket", "light":true, "focus":58, "alt":"A grey handheld with an OMARCHY title screen lies beside a cartridge on an olive table"},
+      {"id":"gameboy-level-nine", "name":"Level Nine", "focus":56, "alt":"A pixel planet with wide rings hangs above the craters of a moon while a small rocket flies up"},
+      {"id":"gameboy-save-point", "name":"Save Point", "focus":70, "alt":"A pixel castle on a cliff looks over a dark sea with a large moon and a small sailing boat"},
+      {"id":"gameboy-night-mode", "name":"Night Mode", "focus":58, "alt":"A grey handheld with a lit planet on its screen lies beside a cartridge in the dark"}
+    ]
   }
 ]
