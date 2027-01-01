@@ -44,13 +44,16 @@
     ]
   },
   {
-    "name": "Catppuccin",
+    "name": "Catppuccin", "release": "catppuccin",
     "colors": ["#89b4fa", "#b4befe", "#cba6f7", "#f5c2e7", "#f5e0dc"],
     "works": [
-      {"id":"alpenglow", "name":"Alpenglow", "focus":51, "alt":"Pink light on a peak above violet mist"},
-      {"id":"transit", "name":"Transit", "focus":59, "alt":"An observatory beneath a crescent moon"},
-      {"id":"tides", "name":"Tides", "focus":53, "alt":"A sailboat beneath a lavender storm cloud"},
-      {"id":"wisteria", "name":"Wisteria", "focus":52, "alt":"Mount Fuji through a curtain of wisteria"}
+      {"id":"catppuccin-rooftops", "name":"Rooftops", "focus":71, "alt":"A black cat as large as a hill sits behind a small town in front of a peach moon"},
+      {"id":"catppuccin-ribbon", "name":"Ribbon", "focus":45, "alt":"A ribbon of light in five pastel colors floats on a solid dark background"},
+      {"id":"catppuccin-moonmilk", "name":"Moonmilk", "focus":57, "alt":"Glowing mist falls from a crescent moon into a mountain valley"},
+      {"id":"catppuccin-moons", "name":"Moons", "focus":81, "alt":"Five moons in five pastel colors hang above a dark fjord"},
+      {"id":"catppuccin-seedhead", "name":"Seedhead", "focus":71, "alt":"A glowing dandelion as tall as a cathedral stands on a hill at night"},
+      {"id":"catppuccin-greenhouse", "name":"Greenhouse", "focus":57, "alt":"A glass house in a dark forest holds a glowing thundercloud"},
+      {"id":"catppuccin-terraces", "name":"Terraces", "focus":50, "alt":"Stone bowls of warm water climb a mountain and glow in pastel colors"}
     ]
   },
   {
