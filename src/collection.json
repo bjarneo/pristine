@@ -698,5 +698,17 @@
       {"id":"gruvbox-v3-evening", "name":"Evening", "focus":80, "alt":"A black cat sits on a utility box and looks at one large cloud above rice fields at dusk"},
       {"id":"gruvbox-v3-night-shift", "name":"Night Shift", "focus":68, "alt":"A giant cat sleeps around a small radio cabin below a large full moon"}
     ]
+  },
+  {
+    "name": "Geiger", "release": "geiger", "wide": false,
+    "colors": ["#e67a4c", "#d3e45c", "#5fe36b", "#62e0b4", "#4fb88a"],
+    "works": [
+      {"id":"geiger-first-daylight", "name":"First Daylight", "focus":65, "alt":"A striped steel shelter door stands half open, and daylight falls on a suitcase while a ruined city waits outside"},
+      {"id":"geiger-good-morning", "name":"Good Morning", "focus":63, "alt":"A rusty household robot on a wheel waters a dead flower bed in front of a ruined suburban house"},
+      {"id":"geiger-brighter-tomorrow", "name":"Brighter Tomorrow", "focus":70, "alt":"A peeling OMARCHY billboard with a cheerful space age house stands before the skyline of a destroyed city"},
+      {"id":"geiger-last-stop", "name":"Last Stop", "focus":48, "alt":"A dust storm comes closer to an abandoned space age diner with two fuel pumps and a rusty car with tail fins"},
+      {"id":"geiger-scrap-town", "name":"Scrap Town", "focus":55, "alt":"Huts of scrap metal and old buses stand below a broken highway, with ruined towers in the haze"},
+      {"id":"geiger-camp", "name":"Camp", "focus":58, "alt":"A small fire burns in an oil drum at an empty camp in a broken high-rise above a ruined city"}
+    ]
   }
 ]

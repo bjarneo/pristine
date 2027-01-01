@@ -104,6 +104,8 @@ function commitSelection(group: number, position: number) {
   const frame = filmstrip.children[index] as HTMLElement;
   filmstrip.scrollLeft = frame.offsetLeft - (filmstrip.clientWidth - frame.offsetWidth) / 2;
   desktop.href = downloadUrl(schemes[group], work.id, '6k');
+  // Hide the wide links of a collection without wide files.
+  ultrawide.hidden = superUltrawide.hidden = schemes[group].wide === false;
   ultrawide.href = downloadUrl(schemes[group], work.id, '21x9');
   superUltrawide.href = downloadUrl(schemes[group], work.id, '32x9');
   mobile.href = downloadUrl(schemes[group], work.id, 'mobile');

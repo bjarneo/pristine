@@ -1,6 +1,8 @@
 # Pristine
 
-Explore 324 wallpapers in 62 collections. Each scene has a 6144 × 3456 desktop image and a 1620 × 3456 phone image.
+Explore 330 wallpapers in 63 collections. Each scene has a 6144 × 3456 desktop image and a 1620 × 3456 phone image.
+
+Geiger has six green scenes of an original 1950s space age world after the bomb. An old household robot still does its work there.
 
 Gruvbox v3 has four painted scenes in the Gruvbox colors. A giant cat lives in the forest, between small traces of old computers.
 
@@ -70,8 +72,8 @@ Astro builds the static site in `dist/`. The Pages workflow uses the repository 
 
 The first 29 collections use JPEG files in `public/wallpapers/`. For a collection with a `release` tag, Pristine links directly to the corresponding GitHub release assets. This keeps the site within the GitHub Pages size limit.
 
-Each wallpaper also has two wide files: 5160 × 2160 for 21:9 screens and 7680 × 2160 for 32:9 screens. The original wallpaper stays in the center at full height, and the scene continues on both sides. All wide files are assets of the `ultrawide` release. Their names end with `-21x9.jpg` and `-32x9.jpg`.
+Each wallpaper outside Geiger also has two wide files: 5160 × 2160 for 21:9 screens and 7680 × 2160 for 32:9 screens. The original wallpaper stays in the center at full height, and the scene continues on both sides. All wide files are assets of the `ultrawide` release. Their names end with `-21x9.jpg` and `-32x9.jpg`. A collection with `"wide": false` in `src/collection.json` has no wide files, and the site hides the two links.
 
 To generate missing exports, run `uv run scripts/export.py --missing`. The script writes tagged downloads to `.cache/releases/<tag>/`. Attach both JPEGs for each new wallpaper to the matching release before deployment.
 
-The desktop exports use 3× super-resolution. Tokyo Night, Gruvbox, Rosé Pine, both GitHub schemes, the three Ayu schemes, both Romakase schemes, Sakura, Aura, Omarchy, Kaiju, Medusa, both Coffee schemes, Elysian, Catppuccin, both Dunes schemes and Gruvbox v3 use the 6K masters in the matching folders of `artworks/`, for example `artworks/ayu-dark/`. Dot Hands uses the original Omarchy Vantablack artwork with a separate portrait composition.
+The desktop exports use 3× super-resolution. Tokyo Night, Gruvbox, Rosé Pine, both GitHub schemes, the three Ayu schemes, both Romakase schemes, Sakura, Aura, Omarchy, Kaiju, Medusa, both Coffee schemes, Elysian, Catppuccin, both Dunes schemes, Gruvbox v3 and Geiger use the 6K masters in the matching folders of `artworks/`, for example `artworks/ayu-dark/`. Dot Hands uses the original Omarchy Vantablack artwork with a separate portrait composition.
