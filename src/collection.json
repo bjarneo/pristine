@@ -660,5 +660,33 @@
       {"id":"elysian-stag", "name":"Stag", "focus":67, "alt":"A large stag with antlers of glowing branches stands in still water between old trees"},
       {"id":"elysian-canopy", "name":"Canopy", "focus":62, "alt":"A giant tree with a waterfall stands above a forest valley in golden mist"}
     ]
+  },
+  {
+    "name": "Dunes", "release": "dunes",
+    "colors": ["#f7a860", "#edd080", "#b4b878", "#dfa596", "#190e14"],
+    "works": [
+      {"id":"dunes-eclipse", "name":"Eclipse", "focus":69, "alt":"A giant black sun rests in circles of sand at night"},
+      {"id":"dunes-well", "name":"Well", "focus":65, "alt":"A black pool between dunes holds a glowing moon that is not in the sky at night"},
+      {"id":"dunes-hourglass", "name":"Hourglass", "focus":68, "alt":"Sand falls from a second desert that hangs upside down above the dunes at night"},
+      {"id":"dunes-veil", "name":"Veil", "focus":69, "alt":"A giant figure sits under a cloth that becomes the dunes at night"},
+      {"id":"dunes-ascent", "name":"Ascent", "focus":57, "alt":"A ribbon of sand climbs from the crest of a dune to the moon at night"},
+      {"id":"dunes-breaker", "name":"Breaker", "focus":57, "alt":"A wave of sand curls around a small moon at night"},
+      {"id":"dunes-spiral", "name":"Spiral", "focus":61, "alt":"A dune turns into a spiral with a glow in its center at night"},
+      {"id":"dunes-manta", "name":"Manta", "focus":66, "alt":"A giant ray glides above the dunes at night"}
+    ]
+  },
+  {
+    "name": "Dunes Day", "light": true, "release": "dunes",
+    "colors": ["#f6edde", "#af5028", "#3e2732", "#dcb68c", "#b79a9c"],
+    "works": [
+      {"id":"dunes-day-eclipse", "name":"Eclipse", "focus":69, "alt":"A giant black sun rests in circles of sand in pale morning light"},
+      {"id":"dunes-day-well", "name":"Well", "focus":65, "alt":"A black pool between dunes holds a glowing moon that is not in the sky in pale morning light"},
+      {"id":"dunes-day-hourglass", "name":"Hourglass", "focus":68, "alt":"Sand falls from a second desert that hangs upside down above the dunes in pale morning light"},
+      {"id":"dunes-day-veil", "name":"Veil", "focus":69, "alt":"A giant figure sits under a cloth that becomes the dunes in pale morning light"},
+      {"id":"dunes-day-ascent", "name":"Ascent", "focus":57, "alt":"A ribbon of sand climbs from the crest of a dune to the moon in pale morning light"},
+      {"id":"dunes-day-breaker", "name":"Breaker", "focus":57, "alt":"A wave of sand curls around a small moon in pale morning light"},
+      {"id":"dunes-day-spiral", "name":"Spiral", "focus":61, "alt":"A dune turns into a spiral with a glow in its center in pale morning light"},
+      {"id":"dunes-day-manta", "name":"Manta", "focus":66, "alt":"A giant ray glides above the dunes in pale morning light"}
+    ]
   }
 ]

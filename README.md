@@ -1,6 +1,8 @@
 # Pristine
 
-Explore 304 wallpapers in 59 collections. Each scene has a 6144 × 3456 desktop image and a 1620 × 3456 phone image.
+Explore 320 wallpapers in 61 collections. Each scene has a 6144 × 3456 desktop image and a 1620 × 3456 phone image.
+
+Dunes has eight impossible places in a desert at night, and Dunes Day shows the same places in the morning. Both collections belong to one Omarchy theme with a dark and a light mode.
 
 Catppuccin has seven new night scenes in midnight blue with soft pastel light. Rooftops shows a cat as large as a hill behind a small town. Ribbon floats on the solid background color of the theme.
 
@@ -70,4 +72,4 @@ Each wallpaper also has two wide files: 5160 × 2160 for 21:9 screens and 7680 �
 
 To generate missing exports, run `uv run scripts/export.py --missing`. The script writes tagged downloads to `.cache/releases/<tag>/`. Attach both JPEGs for each new wallpaper to the matching release before deployment.
 
-The desktop exports use 3× super-resolution. Tokyo Night, Gruvbox, Rosé Pine, both GitHub schemes, the three Ayu schemes, both Romakase schemes, Sakura, Aura, Omarchy, Kaiju, Medusa, both Coffee schemes, Elysian and Catppuccin use the 6K masters in the matching folders of `artworks/`, for example `artworks/ayu-dark/`. Dot Hands uses the original Omarchy Vantablack artwork with a separate portrait composition.
+The desktop exports use 3× super-resolution. Tokyo Night, Gruvbox, Rosé Pine, both GitHub schemes, the three Ayu schemes, both Romakase schemes, Sakura, Aura, Omarchy, Kaiju, Medusa, both Coffee schemes, Elysian, Catppuccin and both Dunes schemes use the 6K masters in the matching folders of `artworks/`, for example `artworks/ayu-dark/`. Dot Hands uses the original Omarchy Vantablack artwork with a separate portrait composition.

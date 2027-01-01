@@ -8,13 +8,15 @@ export function downloadUrl(scheme: { release?: string }, id: string, format: '6
 }
 
 function themeSlug(name: string) {
+  // One repository holds the night mode and the day mode of Dunes.
+  if (name.startsWith('Dunes')) return 'dunes';
   const slug = name.toLowerCase().normalize('NFD').replace(/\p{M}/gu, '').replace(/[^a-z0-9]+/g, '-');
   const unversioned = slug === 'trollsk' || slug === 'romance' || slug === 'sakura' || slug === 'aura' || slug === 'kaiju' || slug === 'medusa' || slug === 'elysian' || slug.startsWith('coffee') || slug.startsWith('romakase') || slug.startsWith('fire-goat-');
   return `${slug}${unversioned ? '' : slug === 'tokyo-night' ? '-v3' : '-v2'}`;
 }
 
 // These collections have no page on themes.omarchy.org. They link to its start page.
-const unlisted = ['Omarchy', 'Kaiju'];
+const unlisted = ['Omarchy', 'Dunes', 'Dunes Day'];
 
 export function themePage(name: string) {
   return unlisted.includes(name)
